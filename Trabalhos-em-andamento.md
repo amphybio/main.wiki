@@ -1,4 +1,5 @@
-## Capítulo RKIP - [projeto](https://github.com/orgs/amphybio/projects/1) / [repositório](https://github.com/leogama/rkip_chapter)
+## Capítulo RKIP
+[[kanban](https://github.com/orgs/amphybio/projects/1)] [[repositório](https://github.com/leogama/rkip_chapter)]
 > This is to inform you of a new book focused on RKIP titled “Prognostic and Therapeutic Applications of RKIP” that I wish to bring to your attention. Based on your expertise in this field, please find attached a personal and exclusive invitation to contribute a chapter in this new book.
 
 Etapa        | Prazo (sugestão Léo)
@@ -8,7 +9,7 @@ Versão final | 22/07/2019
 Revisão      | 29/07/2019
 Submissão    | 31/07/2019
 
-Envolvidos:
+Colaboradores:
 - Alexandre
 - Mauro
 - Poliana
