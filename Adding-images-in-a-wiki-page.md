@@ -4,7 +4,7 @@ The GitHub wiki does not allow direct upload of images. If you want to include a
 - [WikiMedia Commons](https://commons.wikimedia.org/w/index.php?search) - these are free to use and shouldn't become unavailable in the future
 - [Google image search](https://www.google.com) - drag and drop your image over the search bar to find similar images
 
-[[https://i.giphy.com/media/WqhL2dIPiUMEg/giphy.gif]]
+[[https://smallbusiness.com/wp-content/uploads/2015/05/reverse-search1.gif]]
 
 ## Upload the image to main repository
 1. Rename the file to match the wiki page name (ex: `Adding-images-in-a-wiki-page-2.jpg`)
