@@ -1,0 +1,1 @@
+LaTeX manual: https://github.com/amphybio/main/raw/master/documents/Latex.pdf
