@@ -8,5 +8,5 @@ The GitHub wiki does not allow direct upload of images. If you want to include a
 
 ## Upload the image to main repository
 1. Rename the file to match the wiki page name (ex: `Adding-images-in-a-wiki-page-2.jpg`)
-2. Go to the [https://github.com/amphybio/main/tree/master/wiki](wiki directory in main repository)
+2. Go to the [wiki directory in main repository](https://github.com/amphybio/main/tree/master/wiki)
 3. Click in the "Upload files" button and send the image like in [these instructions](https://help.github.com/en/articles/adding-a-file-to-a-repository)
