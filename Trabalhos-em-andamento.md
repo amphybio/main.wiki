@@ -9,6 +9,16 @@ Versão final | 22/07/2019
 Revisão      | 29/07/2019
 Submissão    | 31/07/2019
 
+sub-etapa | prazo
+----|----
+graficos v.0 | 15/07
+descrição transcrição eucariotos v.0 | 16/7
+descrição regulação eucariotos v.0 | 16/7
+descrição dos gráficos e resultados v.0 | 16/7
+discussão dos resultados e gráficos | 18/7
+inclusão de referencias bibliográficas e citação | 20/7
+enumeração de formulas utilizadas | 22/7
+
 Colaboradores:
 - Alexandre
 - Mauro
