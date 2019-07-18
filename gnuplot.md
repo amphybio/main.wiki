@@ -7,4 +7,4 @@ Here is the full documentation for the latest version of gnuplot 5.2.[latest ver
 
 Gnuplot pages in Portuguese:
 - [gnuplot FAQ](http://pages.udesc.br/~j6ca/) for Brazilian users
-- [Aplicativo gnuplot](http://www.prudente.unesp.br/dcartog/galo/gnuplot/): Comandos básicos, tutorial e exemplos de aplição by prof. Mauricio Galo
+- [Tutorial](http://gege.fct.unesp.br/docentes/carto/galo/web/gnuplot/pdf/2017_Galo_Gnuplot_Tutorial.pdf): : introdução ao uso do aplicativo by prof. Mauricio Galo
