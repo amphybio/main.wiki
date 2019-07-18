@@ -1,4 +1,4 @@
-Here is the full documentation for the latest version of gnuplot 5.2.[latest version of gnuplot 5.2](http://www.gnuplot.info/docs_5.2/Gnuplot_5.2.pdf)
+Here is the full documentation for the [latest version of gnuplot 5.2.](http://www.gnuplot.info/docs_5.2/Gnuplot_5.2.pdf)
 
 - Tutorial for gnuplot 4.2 at [IBM Developer Works](https://www.ibm.com/developerworks/aix/library/au-gnuplot/)
 - A brief [gnuplot tutorial](http://people.duke.edu/~hpgavin/gnuplot.html) by Henri Gavin 
