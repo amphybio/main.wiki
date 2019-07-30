@@ -1,4 +1,4 @@
-**Contents:** [Installation](#installation), [Usage](#usage), [Resources](#resources), [References](#references)
+**Contents:** [Installation](#installation), [Usage](#usage), [Output](#output), [Resources](#resources), [References](#references)
 ***
 `gnuplot` is an open source command-line program that can generate high quality two- and three-dimensional plots of functions, data, and data fits. It is a program with a fairly long history, dating back to 1986. Despite its name, this software is not part of the GNU project.[⁽¹⁾](#references)
 
@@ -30,6 +30,14 @@ Installers for Windows are available on [SourceForge](https://sourceforge.net/pr
 
 ## Usage
 TODO: Interactive mode, batch mode, one-liners, libraries...
+
+## Output
+A plot can be sent to an interactive window or to a file (or pipe) depending on the selected **terminal**.
+
+### PostScript
+* http://gnuplot.sourceforge.net/docs_4.2/node410.html
+* http://gnuplot.sourceforge.net/docs_4.2/node411.html
+* http://www.gnuplotting.org/tag/postscript/
 
 ## Resources
 Here is the full documentation for the [latest version of gnuplot 5.2.](http://www.gnuplot.info/docs_5.2/Gnuplot_5.2.pdf)
