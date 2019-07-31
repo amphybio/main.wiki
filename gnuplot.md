@@ -35,12 +35,29 @@ TODO: Interactive mode, batch mode, one-liners, libraries...
 A plot can be sent to an interactive window or to a file (or pipe) depending on the selected **terminal**.
 
 ### PostScript
-* http://gnuplot.sourceforge.net/docs_4.2/node410.html
-* http://gnuplot.sourceforge.net/docs_4.2/node411.html
+The `postscript` terminal is an option for producing vector graphics, which can be rescaled without quality loss. Thought PS files are not directly used for printing nowadays, images in EPS file format are still common:
+
+> `eps` mode generates EPS (Encapsulated PostScript) output, which is just regular PostScript with some additional lines that allow the file to be imported into a variety of other applications. […] In `eps` mode the whole plot, including the fonts, is **reduced to half of the default size**.[⁽²⁾](#references)
+
+The default options for `eps` mode in gnuplot 5.0+ results in an image size of 5 x 3.5 inches and font size 7pt:
+> `default` sets all options to their defaults: `landscape`, `monochrome`, `dl 1.0`, `lw 1.0`, `defaultplex`, `enhanced`, "Helvetica" and 14pt.  Default size of a PostScript plot is 10 inches wide and 7 inches high.[⁽²⁾](#references)
+
+The **minimal command** for producing colored high-quality EPS files is thus:
+
+```
+set term postscript eps color
+```
+
+A complete example with options:
+
+```
+set terminal postscript eps color size 4,3 font "Helvetica,20" linewidth 2
+```
+
 * http://www.gnuplotting.org/tag/postscript/
 
 ## Resources
-Here is the full documentation for the [latest version of gnuplot 5.2.](http://www.gnuplot.info/docs_5.2/Gnuplot_5.2.pdf)
+Here is the full documentation in PDF for the [latest version of gnuplot 5.2.](http://www.gnuplot.info/docs_5.2/Gnuplot_5.2.pdf)
 
 - Tutorial for gnuplot 4.2 at [IBM Developer Works](https://www.ibm.com/developerworks/aix/library/au-gnuplot/)
 - A brief [gnuplot tutorial](http://people.duke.edu/~hpgavin/gnuplot.html) by Henri Gavin 
@@ -52,3 +69,4 @@ Gnuplot page in Portuguese:
 
 # References
 1. Wikipedia - https://en.wikipedia.org/wiki/Gnuplot
+2. Gnuplot 5.2 full documentation - http://www.gnuplot.info/docs_5.2/Gnuplot_5.2.pdf
