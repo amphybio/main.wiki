@@ -67,6 +67,10 @@ Here is the full documentation in PDF for the [latest version of gnuplot 5.2.](h
 Gnuplot page in Portuguese:
 - [Tutorial](http://gege.fct.unesp.br/docentes/carto/galo/web/gnuplot/pdf/2017_Galo_Gnuplot_Tutorial.pdf): introdução ao uso do aplicativo gnuplot by prof. Mauricio Galo
 
+Gnuplot book on Library Genesis: http://gen.lib.rus.ec/search.php?&req=gnuplot+in+action&sort=year&sortmode=DESC
+
+Cheat Sheets on repository: https://github.com/amphybio/main/tree/master/documents/gnuplot
+
 # References
 1. Wikipedia - https://en.wikipedia.org/wiki/Gnuplot
 2. Gnuplot 5.2 full documentation - http://www.gnuplot.info/docs_5.2/Gnuplot_5.2.pdf
