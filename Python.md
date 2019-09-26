@@ -12,7 +12,7 @@ Livro excelente: https://introcs.cs.princeton.edu/python
 Outras referências:
 * https://opentechschool.github.io/python-beginners/en
 * https://docs.python-guide.org
-* https://diveinto.org/python3/table-of-contents
+* https://diveinto.org/python3/table-of-contents.html
 * https://en.wikibooks.org/wiki/Python_Programming
 * https://web.archive.org/web/20170808170649/stackoverflow.com/documentation/python/topics
 misturam
