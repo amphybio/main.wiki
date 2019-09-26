@@ -28,7 +28,7 @@ Referências em português: https://wiki.python.org/moin/PortugueseLanguage
 * **SciPy**: pacote com a principal coleção de bibliotecas científicas para Python, como Numpy, SymPy, matplotlib e muitas outras.
 * **NumPy**: biblioteca numérica para Python, com tipos básicos (ex.: `array`) e funções otimizadas para computação _numérica_.
 * **SymPy**: biblioteca matemática para computação _simbólica_, funciona como um CAS (_computer algebra system_) completo.
-* **PyPI**: o repositório de software código aberto do Python (de onde vêm os pacotes da `Anaconda`, abaixo).
+* **PyPI**: o repositório de software código aberto do Python (de onde vêm os pacotes da Anaconda, abaixo).
 * **pip**: o gerenciador de pacotes padrão do Python, que instala a partir do código fonte quando há (sub)módulos em linguagens compiladas —necessário para instalar módulos não disponíveis por outros gerenciadores de pacotes.
 * **Anaconda**: uma "distribuição" de Python que vem com muito dos intens acima inclusos.
-* **conda**: o gerenciador de pacotes do Anaconda, que permite instalar módulos pré-compilados, mesmo no Windows (similar ao `apt` do Debian), e também ajuda a criar e a usar "virtual environments".
+* **conda**: o gerenciador de pacotes da Anaconda, que permite instalar módulos pré-compilados, mesmo no Windows (similar ao `apt` do Debian), e também ajuda a criar e a usar "_virtual environments_".
