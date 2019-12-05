@@ -1,15 +1,20 @@
-|AMPhyBio|
-|-|
-|[AMPhyBio Laboratory](/amphybio/main/wiki/AMPhyBio-Laboratory)|
-|[CTO Icesp](/amphybio/main/wiki/CTO-Icesp)|
-|[Ongoing projects](/amphybio/main/wiki/Ongoing-projects)|
-|[Server access](/amphybio/main/wiki/Server-access)|
+## AMPhyBio
+[AMPhyBio Laboratory](/amphybio/main/wiki/AMPhyBio-Laboratory)
+
+[CTO Icesp](/amphybio/main/wiki/CTO-Icesp)
+
+[Ongoing projects](/amphybio/main/wiki/Ongoing-projects)
+
+[Server access](/amphybio/main/wiki/Server-access)
 
 ## Tools
-* [Command-line](/amphybio/main/wiki/Command-line-basics)
-* [gnuplot](/amphybio/main/wiki/gnuplot)
-* [LaTeX](/amphybio/main/wiki/LaTeX)
-* [Python](/amphybio/main/wiki/Python)
+[Command-line](/amphybio/main/wiki/Command-line-basics)
+
+[gnuplot](/amphybio/main/wiki/gnuplot)
+
+[LaTeX](/amphybio/main/wiki/LaTeX)
+
+[Python](/amphybio/main/wiki/Python)
 
 ## References
 [Inference](/amphybio/main/wiki/Inference)
