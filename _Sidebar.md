@@ -10,6 +10,8 @@
 ## Tools
 [Command-line](/amphybio/main/wiki/Command-line-basics)
 
+[git](/amphybio/main/wiki/git)
+
 [gnuplot](/amphybio/main/wiki/gnuplot)
 
 [LaTeX](/amphybio/main/wiki/LaTeX)
