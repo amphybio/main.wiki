@@ -1,15 +1,21 @@
-O Centro de Investigação Translacional em Oncologia (**CTO**) do Instituto do Câncer do Estado de São Paulo (**Icesp**) é um centro de pesquisas onde estão localizados mais de uma dezena de grupos de pesquisadores que, além de desenvolverem seus próprios projetos, colaboram dentro de programas mais amplos. O CTO também abriga alguns dos equipamentos da Programa Rede de Equipamentos Multiusuários da FMUSP e o BioBanco USP da Rede Acadêmica de Pesquisa em Câncer, Inovação e Educação.[⁽¹⁾](#referências)
+**[Contatos (ramais)](#Contatos-ramais) - [Áreas de pesquisa](#Áreas-de-pesquisa)**
+
+O Centro de Investigação Translacional em Oncologia (**CTO**) do Instituto do Câncer do Estado de São Paulo (**Icesp**) é um centro de pesquisas onde estão localizados mais de uma dezena de grupos de pesquisadores que, além de desenvolverem seus próprios projetos, colaboram dentro de programas mais amplos. O CTO também abriga alguns dos equipamentos do Programa Rede de Equipamentos Multiusuários da FMUSP e o BioBanco USP da Rede Acadêmica de Pesquisa em Câncer, Inovação e Educação.[⁽¹⁾](#referências)
+
+É a unidade laboratorial nº 24 dos Laboratórios de Investigação Médica (LIM 24) do HCFMUSP, vinculado ao Departamento de Radiologia e Oncologia da FMUSP.
 
 [[https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Instituto_do_C%C3%A2ncer_de_S%C3%A3o_Paulo_Octavio_Frias_de_Oliveira.jpg/156px-Instituto_do_C%C3%A2ncer_de_S%C3%A3o_Paulo_Octavio_Frias_de_Oliveira.jpg]]
 
-## Informações úteis
-* Cristiane Landim de Lana (Cris): cristiane.lana (at) hc.fm.usp.br - 3893-**3029**
-* Serviço de TI: 3893-**3000** (ramal)
+## Contatos (ramais)
+* Secretária do CTO: **Cris**tiane Landim de Lana - cristiane.lana (at) hc.fm.usp.br - 3893-**3029**
+* Help desk da **TI**: 3893-**3000**
+* Sala dos PCs (Sala de Estudos/Workstations): 3893-**3552**
+  * para solicitação no help desk: sala **nº 59**
 
-### Acesso e cadastro (crachá)
-TODO:
-* acesso ao prédio (carteirinha USP permite?) e ao CTO
-* como cadastrar/fazer crachá
+### Acesso e cadastro
+O acesso ao CTO é feito pela entrada principal do Icesp na Av. Dr Arnaldo, 251 (próxima às estações do metrô Clínicas e Paulista), pela portaria dos colaboradores (1º subsolo, descendo escadas à direita da entrada de pacientes no térreo).
+
+Para acesso regular, é necessário fazer cadastro de crachá/cartão USP e assinar o "termo de voluntariado" do Icesp com a Cris, secretária do CTO. As normas de segurança do instituto exigem o uso de calças compridas e calçados fechados no interior dos laboratórios e que a carteira de vacinação esteja sempre em dia.
 
 ## Áreas de pesquisa
 
