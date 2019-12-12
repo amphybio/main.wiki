@@ -1,5 +1,5 @@
-**Contents:** [Installation](#installation), [Usage](#usage), [Output](#output), [Resources](#resources), [References](#references)
-***
+**[Installation](#installation) - [Usage](#usage) - [Output](#output) - [Resources](#resources) - [References](#references)**
+
 `gnuplot` is an open source command-line program that can generate high quality two- and three-dimensional plots of functions, data, and data fits. It is a program with a fairly long history, dating back to 1986. Despite its name, this software is not part of the GNU project.[⁽¹⁾](#references)
 
 Points and lines plot with subplot | 3D bar plot | 3D surface
