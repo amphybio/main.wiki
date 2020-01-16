@@ -39,8 +39,10 @@ The `postscript` terminal is an option for producing vector graphics, which can 
 
 > `eps` mode generates EPS (Encapsulated PostScript) output, which is just regular PostScript with some additional lines that allow the file to be imported into a variety of other applications. […] In `eps` mode the whole plot, including the fonts, is **reduced to half of the default size**.[⁽²⁾](#references)
 
-The default options for `eps` mode in gnuplot 5.0+ results in an image size of 5 x 3.5 inches and font size 7pt:
+The **default options** for `eps` mode in gnuplot 5.0+ results in an **image size of 5 x 3.5 inches** and **font size of 7pt**:
 > `default` sets all options to their defaults: `landscape`, `monochrome`, `dl 1.0`, `lw 1.0`, `defaultplex`, `enhanced`, "Helvetica" and 14pt.  Default size of a PostScript plot is 10 inches wide and 7 inches high.[⁽²⁾](#references)
+
+The default PS size of 10 x 7 inches and aspect ratio of 10:7 ≃ 1.429 are close enough to the A4 paper size of 11.7 x 8.25 inches and aspect ratio of √2:1 ≃ 1.414. An EPS graph with the default size would fit nicely in the top half of an A4 paper sheet.
 
 The **minimal command** for producing colored high-quality EPS files is thus:
 
