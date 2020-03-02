@@ -1,0 +1,1 @@
+Basic turotial: [[https://www.ssh.com/ssh/command]]
