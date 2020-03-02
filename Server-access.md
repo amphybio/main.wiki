@@ -9,7 +9,7 @@ $ passwd
 ```
 
 # SSH access
-The most recent versions of all major operating systems (including Windows, in which it just needs to [be enabled](https://winaero.com/blog/enable-openssh-client-windows-10/)) come with the OpenSSH Client pre-installed by default. To connect to the server, open a terminal window and use the `ssh` command with **your server's username** and the IP address as follows:
+The most recent versions of all major operating systems come with the OpenSSH Client pre-installed by default —including Windows, in which it just needs to [be enabled](https://winaero.com/blog/enable-openssh-client-windows-10/)). To connect to the server, open a terminal window and use the `ssh` command with **your server's username** and the IP address as follows:
 ```
 $ ssh username@143.107.58.80
 ```
