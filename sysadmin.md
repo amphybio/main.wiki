@@ -5,7 +5,7 @@ Links relevant to the administration of AMPhyBio Lab machines and network.
 * [Config files repository](https://github.com/amphybio/sysadmin)
 
 ## Wiki pages
-[EACH server setup](EACH-server-setup)
+[[EACH server setup]]
 
 ## Resources
 * [Linux Journey](https://linuxjourney.com) → great tutorials for Linux
