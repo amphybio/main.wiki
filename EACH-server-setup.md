@@ -1,11 +1,99 @@
-**Contents:** [Hardware](#hardware-specifications), [OS](#operating-system)
+**Tópicos:**
+[Hardware](#especificações-de-hardware),
+[SO](#sistema-operacional),
+[Usuários](#usuários),
+[Rede](#configurações-de-rede),
+[Segurança](#configurações-de-segurança),
+[Diversos](#diversos),
+[Lista de softwares](#lista-de-softwares-instalados)
 ***
 
-# Hardware specifications
+# [TODO] Especificações de hardware
 
-# Operating system
+# Sistema operacional
+Ubuntu Server 18.04 LTS (long-term support) com suporte [até abril de 2023](https://wiki.ubuntu.com/BionicBeaver/ReleaseNotes).
 
-# Motd
+Documentação: [[https://help.ubuntu.com/18.04/serverguide]]
+
+# Usuários
+O Ubuntu utiliza o sistema de usuários padrão do Linux, com comandos derivados do Debian como `adduser` e `deluser` para gerenciá-los. Acesso a arquivos e recursos do sistema são controlados com permissões de arquivo, grupos e pela ferramenta `sudo`.
+
+## Gerenciamento
+
+### Adicionar um usuário
+Um administrador (usuário no grupo `sudo`) precisa executar o comando:
+```
+$ sudo adduser <username>
+```
+O programa mostrará uma série de _prompts_ para inserir as informações do novo usuário. Observações:
+* O nome de usuário pode ser qualquer sequência iniciada com uma letra (minúscula, sem acentos ou cedilhas), seguida por letras, dígitos, pontos (`.`), traços (`-`) e _underlines_ (`_`).
+* Se o usuário não estiver presente para inserir sua senha, criar e anotar uma senha aleatória*.
+* Os campos "Room Number", "Work Phone" e "Home Phone" podem ser deixados em branco.
+* No quinto e último campo, "Others", **colocar um endereço de e-mail** do usuário.
+
+(*) Enviar a senha para o usuário e pedir para ele substituí-la após o primeiro login usando o comando `passwd`.
+
+### Remover um usuário
+Executar o comando:
+```
+$ sudo deluser <username>
+```
+Por padrão, o diretório principal do usuário (`/home/<username>`) é removido após ser feito um backup dos arquivos para `/home/.backup`.
+
+### [TODO] Trocar uma senha perdida
+
+### Referências
+* Ubuntu Server Guide - [User Management](https://help.ubuntu.com/18.04/serverguide/user-management.html)
+* Debian Administrator's Handbook - [User and Group Databases](https://www.debian.org/doc/manuals/debian-handbook/sect.user-group-databases.en.html) ([português](https://www.debian.org/doc/manuals/debian-handbook/sect.user-group-databases.pt-br.html)) e [Creating Accounts](https://www.debian.org/doc/manuals/debian-handbook/sect.creating-accounts.en.html) ([português](https://www.debian.org/doc/manuals/debian-handbook/sect.creating-accounts.pt-br.html))
+* Debian Wiki - [UsersAndGroups](https://wiki.debian.org/UsersAndGroups)
+
+## [TODO] Permissões
+
+### Referências
+* Ubuntu Community Wiki - [RootSudo](https://help.ubuntu.com/community/RootSudo) e [Sudoers](https://help.ubuntu.com/community/Sudoers)
+
+## Cotas de espaço em disco (`quota`)
+
+`/etc/adduser.conf`
+`/etc/fstab`
+
+- Soft limit de 1TB e hard limit de 2TB na partição `/home` (±3TB de capacidade), usando como modelo para novos usuários o usuário `root`
+        Nota: foi estabelecido um limite generoso para uso de espaço apenas para evitar que um usuário acidentalmente esgote todo o espaço em disco e torne o sistema inutilizável ou provoque erros em tarefas sendo executadas por outros usuários.
+
+# Configurações de rede
+## Endereços IP
+
+`/etc/netplan/01-netcfg.yaml`
+
+- IP fixo cedido pela USP: 143.107.58.80 (gateway 143.107.58.1)
+- [Servidores DNS da USP](https://dnssec.usp.br/operacao/recursivos-para-comunidade-usp/): 143.107.253.3, 143.107.51.2
+## Acesso remoto
+
+`/etc/ssh/sshd_config`
+
+- Porta 80 como alternativa para SSH
+
+# Configurações de segurança
+## Repositórios e atualizações de segurança
+
+`/etc/apt/sources.list`
+
+- Unattended upgrades?
+## Bloqueio de tentativas de invasão via SSH
+
+`/etc/fail2ban/jail.local`
+
+- Usuários são bloquados por uma hora se tentarem a senha errada 10 vezes consecutivas
+- Usuário `root` tem acesso proibido por padrão
+## Comandos que requerem privilégios de administrador
+
+`/etc/sudoers`
+`/usr/local/bin/pkg`
+
+- Pequeno programa `pkg` com comando `install` que permite a alguns usuários instalar novos pacotes (mas não permite atualizar ou remover pacotes)
+
+# Diversos
+
 ## Mensagem de boas-vidas customizada
 
 `/etc/motd`
@@ -36,47 +124,8 @@ lrwxrwxrwx 1 root root   46 ago  1 17:59 50-landscape-sysinfo -> /usr/share/land
 `/etc/skel/.profile`
 
 - Fortunes do Tux (usuários podem desativar)
-# Recursos
-## Quotas de espaço em disco
 
-`/etc/adduser.conf`
-`/etc/fstab`
-
-- Soft limit de 1TB e hard limit de 2TB na partição `/home` (±3TB de capacidade), usando como modelo para novos usuários o usuário `root`
-        Nota: foi estabelecido um limite generoso para uso de espaço apenas para evitar que um usuário acidentalmente esgote todo o espaço em disco e torne o sistema inutilizável ou provoque erros em tarefas sendo executadas por outros usuários.
-# Rede
-## Endereços IP
-
-`/etc/netplan/01-netcfg.yaml`
-
-- IP fixo cedido pela USP: 143.107.58.80 (gateway 143.107.58.1)
-- [Servidores DNS da USP](https://dnssec.usp.br/operacao/recursivos-para-comunidade-usp/): 143.107.253.3, 143.107.51.2
-## Acesso remoto
-
-`/etc/ssh/sshd_config`
-
-- Porta 80 como alternativa para SSH
-# Segurança
-## Repositórios e atualizações de segurança
-
-`/etc/apt/sources.list`
-
-- Unattended upgrades?
-## Bloqueio de tentativas de invasão via SSH
-
-`/etc/fail2ban/jail.local`
-
-- Usuários são bloquados por uma hora se tentarem a senha errada 10 vezes consecutivas
-- Usuário `root` tem acesso proibido por padrão
-## Comandos que requerem privilégios de administrador
-
-`/etc/sudoers`
-`/usr/local/bin/pkg`
-
-- Pequeno programa `pkg` com comando `install` que permite a alguns usuários instalar novos pacotes (mas não permite atualizar ou remover pacotes)
-# Software
-
-Lista de programas instalados:
+# Lista de softwares instalados
 
 - Ferramentas de programação
     - “C toolkit”
