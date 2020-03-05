@@ -20,7 +20,7 @@ O Ubuntu utiliza o sistema de usuários padrão do Linux, com comandos derivados
 
 ## Gerenciamento
 
-### Adicionar um usuário
+### Adicionar um usuário – [`adduser.conf`](https://github.com/amphybio/sysadmin/commits/master/each-server/adduser.conf)
 Um administrador (usuário no grupo `sudo`) precisa executar o comando:
 ```
 $ sudo adduser <username>
@@ -33,7 +33,7 @@ O programa mostrará uma série de _prompts_ para inserir as informações do no
 
 (*) Enviar a senha para o usuário e pedir para ele substituí-la após o primeiro login usando o comando `passwd`.
 
-### Remover um usuário
+### Remover um usuário – [`deluser.conf`](https://github.com/amphybio/sysadmin/commits/master/each-server/deluser.conf)
 Executar o comando:
 ```
 $ sudo deluser <username>
