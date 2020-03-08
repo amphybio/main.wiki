@@ -16,6 +16,11 @@ Ubuntu Server 18.04 LTS (long-term support) com suporte [até abril de 2023](htt
 Documentação: [[https://help.ubuntu.com/18.04/serverguide]]
 
 # Usuários
+**Subtópicos:**
+[Gerenciamento](#gerenciamento),
+[Permissões](#permissões),
+[Recursos](#recursos-de-hardware)
+
 O Ubuntu utiliza o sistema de usuários padrão do Linux, com comandos derivados do Debian como `adduser` e `deluser` para gerenciá-los. Acesso a arquivos e recursos do sistema são controlados com permissões de arquivo, grupos e pela ferramenta `sudo`.
 
 ## Gerenciamento
@@ -52,8 +57,10 @@ Por padrão, o diretório principal do usuário (`/home/<username>`) é removido
 ### Referências
 * Ubuntu Community Wiki - [RootSudo](https://help.ubuntu.com/community/RootSudo) e [Sudoers](https://help.ubuntu.com/community/Sudoers)
 
-## Cotas de espaço em disco (`quota`)
+## Recursos de hardware
+`cgroups` e `quota` são ferramentas do kernel Linux que permitem controlar recursos de hardware utilizados por usuário. Por exemplo, `cgroups` pode limitar o uso de CPU e memória RAM e `quota`, de espaço em disco.
 
+### Cotas de espaço em disco (`quota`)
 `/etc/adduser.conf`
 `/etc/fstab`
 
