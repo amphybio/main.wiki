@@ -21,7 +21,7 @@ Documentação: [[https://help.ubuntu.com/18.04/serverguide]]
 [Permissões](#permissões),
 [Recursos](#recursos-de-hardware)
 
-O Ubuntu utiliza o sistema de usuários padrão do Linux, com comandos derivados do Debian como `adduser` e `deluser` para gerenciá-los. Acesso a arquivos e recursos do sistema são controlados com permissões de arquivo, grupos e pela ferramenta `sudo`.
+O Ubuntu utiliza o sistema de usuários padrão do Linux, com comandos derivados do Debian como `adduser` e `deluser` para gerenciá-los. Acesso a arquivos e recursos do sistema são controlados por permissões de arquivo, grupos e pela ferramenta `sudo`.
 
 ## Gerenciamento
 
@@ -31,10 +31,10 @@ Um administrador (usuário no grupo `sudo`) precisa executar o comando:
 $ sudo adduser <username>
 ```
 O programa mostrará uma série de _prompts_ para inserir as informações do novo usuário. Observações:
-* O nome de usuário pode ser qualquer sequência iniciada com uma letra (minúscula, sem acentos ou cedilhas), seguida por letras, dígitos, pontos (`.`), traços (`-`) e _underlines_ (`_`).
+* O nome de usuário pode ser qualquer sequência iniciada com uma letra (minúscula, sem acentos ou cedilhas), seguida por letras, dígitos, pontos (`.`), traços (`-`) e _underlines_ (`_`). [[sysadmin/commit/a92a15a](https://github.com/amphybio/sysadmin/commit/a92a15a)]
 * Se o usuário não estiver presente para inserir sua senha, criar e anotar uma senha aleatória*.
 * Os campos "Room Number", "Work Phone" e "Home Phone" podem ser deixados em branco.
-* No quinto e último campo, "Others", **colocar um endereço de e-mail** do usuário.
+* No quinto e último campo, "Others", **inserir um endereço de e-mail** do usuário.
 
 (*) Enviar a senha para o usuário e pedir para ele substituí-la após o primeiro login usando o comando `passwd`.
 
@@ -43,7 +43,7 @@ Executar o comando:
 ```
 $ sudo deluser <username>
 ```
-Por padrão, o diretório principal do usuário (`/home/<username>`) é removido após ser feito um backup dos arquivos para `/home/.backup`.
+Por padrão, o diretório principal do usuário (`/home/<username>`) é removido após ser feito um backup dos arquivos para `/home/.backup/`. [[sysadmin/commit/7a076ac](https://github.com/amphybio/sysadmin/commit/7a076ac)]
 
 ### [TODO] Trocar uma senha perdida
 
@@ -58,14 +58,20 @@ Por padrão, o diretório principal do usuário (`/home/<username>`) é removido
 * Ubuntu Community Wiki - [RootSudo](https://help.ubuntu.com/community/RootSudo) e [Sudoers](https://help.ubuntu.com/community/Sudoers)
 
 ## Recursos de hardware
-`cgroups` e `quota` são ferramentas do kernel Linux que permitem controlar recursos de hardware utilizados por usuário. Por exemplo, `cgroups` pode limitar o uso de CPU e memória RAM e `quota`, de espaço em disco.
+`cgroups` e `quota` são ferramentas do kernel Linux que permitem controlar recursos de hardware utilizados por usuário, grupo de usuários ou "projeto". Por exemplo, `cgroups` pode limitar o uso de CPU e memória RAM; `quota`, de espaço em disco.
 
-### Cotas de espaço em disco (`quota`)
+### Cotas de espaço em disco ([`quota`](https://manpages.ubuntu.com/manpages/bionic/en/man1/quota.1.html))
+A partição de disco que contém o diretório `/home/`, onde ficam os arquivos dos usuários, possui 2.6 TB de espaço. Para evitar que um usuário acidentalmente esgote todo o espaço, o que poderia provocar erros em tarefas sendo executadas por outros usuários ou até mesmo **impedir o login no sistema**, foi estabelecido uma cota de usuário (_usrquota_) de 2.0 TB. Um _soft limit_ de 1.0 TB faz com que sejamos alertados caso utilizemos espaço acima deste nível.
+
+Para ativar (ou desativar) o mecanismo de cotas, além de ter o módulo do kernel e o utilitário `quota` instalados, é necessário modificar as _flags_ da partição do disco em que se deseja utilizá-lo no arquivo `/etc/fstab`. Também é necessário remontar a partição e, se a remontagem falhar, reinicializar o sistema.
+
 `/etc/adduser.conf`
-`/etc/fstab`
 
-- Soft limit de 1TB e hard limit de 2TB na partição `/home` (±3TB de capacidade), usando como modelo para novos usuários o usuário `root`
-        Nota: foi estabelecido um limite generoso para uso de espaço apenas para evitar que um usuário acidentalmente esgote todo o espaço em disco e torne o sistema inutilizável ou provoque erros em tarefas sendo executadas por outros usuários.
+- usando como modelo para novos usuários o usuário `root`
+
+### Referências
+- Tutorial – [How To Set Filesystem Quotas on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-set-filesystem-quotas-on-ubuntu-18-04)
+- Red Hat Linux's Storage Administration Guide - [Configuring Disk Quotas](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-disk-quotas) e [Managing Disk Quotas](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/s1-disk-quotas-managing)
 
 # Configurações de rede
 ## Endereços IP
