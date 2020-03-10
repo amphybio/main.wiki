@@ -48,14 +48,14 @@ Por padrão, o diretório principal do usuário (`/home/<username>`) é removido
 ### [TODO] Trocar uma senha perdida
 
 ### Referências
-* Ubuntu Server Guide - [User Management](https://help.ubuntu.com/18.04/serverguide/user-management.html)
-* Debian Administrator's Handbook - [User and Group Databases](https://www.debian.org/doc/manuals/debian-handbook/sect.user-group-databases.en.html) ([português](https://www.debian.org/doc/manuals/debian-handbook/sect.user-group-databases.pt-br.html)) e [Creating Accounts](https://www.debian.org/doc/manuals/debian-handbook/sect.creating-accounts.en.html) ([português](https://www.debian.org/doc/manuals/debian-handbook/sect.creating-accounts.pt-br.html))
-* Debian Wiki - [UsersAndGroups](https://wiki.debian.org/UsersAndGroups)
+* Ubuntu Server Guide – [User Management](https://help.ubuntu.com/18.04/serverguide/user-management.html)
+* _Debian Administrator's Handbook_ – [User and Group Databases](https://www.debian.org/doc/manuals/debian-handbook/sect.user-group-databases.en.html) ([português](https://www.debian.org/doc/manuals/debian-handbook/sect.user-group-databases.pt-br.html)) e [Creating Accounts](https://www.debian.org/doc/manuals/debian-handbook/sect.creating-accounts.en.html) ([português](https://www.debian.org/doc/manuals/debian-handbook/sect.creating-accounts.pt-br.html))
+* Debian Wiki – [UsersAndGroups](https://wiki.debian.org/UsersAndGroups)
 
 ## [TODO] Permissões
 
 ### Referências
-* Ubuntu Community Wiki - [RootSudo](https://help.ubuntu.com/community/RootSudo) e [Sudoers](https://help.ubuntu.com/community/Sudoers)
+* Ubuntu Community Wiki – [RootSudo](https://help.ubuntu.com/community/RootSudo) e [Sudoers](https://help.ubuntu.com/community/Sudoers)
 
 ## Recursos de hardware
 `cgroups` e `quota` são ferramentas do kernel Linux que permitem controlar recursos de hardware utilizados por usuário, grupo de usuários ou "projeto". Por exemplo, `cgroups` pode limitar o uso de CPU e memória RAM; `quota`, de espaço em disco.
@@ -63,7 +63,7 @@ Por padrão, o diretório principal do usuário (`/home/<username>`) é removido
 ### Cotas de espaço em disco ([`quota`](https://manpages.ubuntu.com/manpages/bionic/en/man1/quota.1.html))
 A partição de disco que contém o diretório `/home/`, onde ficam os arquivos dos usuários, possui 2.6 TB de espaço. Para evitar que um usuário acidentalmente esgote todo o espaço, o que poderia provocar erros em tarefas sendo executadas por outros usuários ou até mesmo **impedir o login no sistema**, foi estabelecido uma cota de usuário (_usrquota_) de 2.0 TB. Um _soft limit_ de 1.0 TB faz com que sejamos alertados caso utilizemos espaço acima deste nível.
 
-Para ativar (ou desativar) o mecanismo de cotas, além de ter o módulo do kernel e o utilitário `quota` instalados, é necessário modificar as _flags_ da partição do disco em que se deseja utilizá-lo no arquivo `/etc/fstab`. Também é necessário remontar a partição e, se a remontagem falhar, reinicializar o sistema.
+Para ativar (ou desativar) o mecanismo de cotas, além de ter o módulo do kernel e o pacote `quota` instalados, é necessário modificar as _flags_ da partição do disco em que se deseja utilizá-lo no arquivo `/etc/fstab`. Também é necessário remontar a partição e, se a remontagem falhar, reinicializar o sistema.
 
 `/etc/adduser.conf`
 
@@ -71,7 +71,8 @@ Para ativar (ou desativar) o mecanismo de cotas, além de ter o módulo do kerne
 
 ### Referências
 - Tutorial – [How To Set Filesystem Quotas on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-set-filesystem-quotas-on-ubuntu-18-04)
-- Red Hat Linux's Storage Administration Guide - [Configuring Disk Quotas](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-disk-quotas) e [Managing Disk Quotas](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/s1-disk-quotas-managing)
+- _Storage Administration Guide_ (RHEL) – [Configuring Disk Quotas](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-disk-quotas) e [Managing Disk Quotas](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/s1-disk-quotas-managing)
+- Ubuntu Manpages – [`quotactl(2)`](https://manpages.ubuntu.com/manpages/bionic/en/man2/quotactl.2.html)`
 
 # Configurações de rede
 ## Endereços IP
