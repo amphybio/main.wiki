@@ -63,14 +63,11 @@ Por padrão, o diretório principal do usuário (`/home/<username>`) é removido
 ### Cotas de espaço em disco ([`quota`](https://manpages.ubuntu.com/manpages/bionic/en/man1/quota.1.html))
 A partição de disco que contém o diretório `/home/`, onde ficam os arquivos dos usuários, possui 2.6 TB de espaço. Para evitar que um usuário acidentalmente esgote todo o espaço, o que poderia provocar erros em tarefas sendo executadas por outros usuários ou até mesmo **impedir o login no sistema**, foi estabelecido uma cota de usuário (_usrquota_) de 2.0 TB. Um _soft limit_ de 1.0 TB faz com que sejamos alertados caso utilizemos espaço acima deste nível.
 
-Para ativar (ou desativar) o mecanismo de cotas, além de ter o módulo do kernel e o pacote `quota` instalados, é necessário modificar as _flags_ da partição do disco em que se deseja utilizá-lo no arquivo `/etc/fstab`. Também é necessário remontar a partição e, se a remontagem falhar, reinicializar o sistema.
-
-`/etc/adduser.conf`
-
-- usando como modelo para novos usuários o usuário `root`
+A cota de um novo usuário é configurada de forma automática quando ele é criando pelo comando `adduser`, usando como modelo a cota do usuário `root`. Os arquivos de configuração que habilitam esses mecanismos são o `/etc/fstab` e o `/etc/adduser.conf`. [[sysadmin/commit/a2d44af](https://github.com/amphybio/sysadmin/commit/a2d44af)]
 
 ### Referências
 - Tutorial – [How To Set Filesystem Quotas on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-set-filesystem-quotas-on-ubuntu-18-04)
+- ArchWiki – [Disk quota](https://wiki.archlinux.org/index.php/Disk_quota)
 - _Storage Administration Guide_ (RHEL) – [Configuring Disk Quotas](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-disk-quotas) e [Managing Disk Quotas](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/s1-disk-quotas-managing)
 - Ubuntu Manpages – [`quotactl(2)`](https://manpages.ubuntu.com/manpages/bionic/en/man2/quotactl.2.html)`
 
