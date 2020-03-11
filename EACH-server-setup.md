@@ -62,11 +62,11 @@ Os sistemas Unix controlam as permissões de acessos a arquivos, de execução d
 Em distribuições derivadas do Debian (ex.: Ubuntu) por padrão, usuários são atribuídos a um grupo próprio com o mesmo nome, mas podem ser adicionados a grupos extras. No Ubuntu, especificamente, o superusuário `root` (que tem permissão para fazer qualquer coisa no sistema) está desativado, o que significa que não é possível fazer login diretamente como `root` ou usando o comando `su`. No lugar disso, para executar tarefas que necessitam de privilégios de administrador, utiliza-se o comando `sudo`.
 
 ### Permissão para instalar programas ([`sudoers`](https://manpages.ubuntu.com/manpages/bionic/en/man5/sudoers.5.html))
-Um usuário no grupo `sudo` consegue instalar programas e outros pacotes usando o comando `apt`. Uma alternativa para permitir que o usuário faça o mesmo sem ter acesso a todo o sistema é adicioná-lo a uma lista de permissão para execução de um comando específico. Como o comando `apt` pode ser perigoso —principalmente para pessoas inexperientes—, temos um script chamado [**`pkg`**](https://github.com/amphybio/sysadmin/blob/master/each-server/bin/pkg) que implementa uma versão restrita do `apt`, executando a instalação de pacotes mas não a desinstalação por exemplo.
+Um usuário no grupo `sudo` consegue instalar programas e outros pacotes usando o comando `apt`. Uma alternativa para permitir que o usuário faça o mesmo sem ter acesso a todo o sistema é adicioná-lo a uma lista de permissão para execução de um comando específico. Como o comando `apt` pode ser perigoso —principalmente para pessoas inexperientes—, temos um script chamado [**`pkg`**](https://github.com/amphybio/sysadmin/blob/master/each-server/bin/pkg) que implementa uma versão restrita do `apt`, executando a instalação de pacotes mas não a desinstalação por exemplo. [[sysadmin/commit/30e3243](https://github.com/amphybio/sysadmin/commit/30e3243)]
 
-Um administrador deve adicioná-lo à lista `INSTALL` no arquivo [`/etc/sudoers`](https://github.com/amphybio/sysadmin/blob/master/each-server/sudoers):
+Um administrador **deve utilizar o comando `sudo visudo`** para adicionar o usuário à lista `INSTALL` do arquivo [`/etc/sudoers`](https://github.com/amphybio/sysadmin/blob/master/each-server/sudoers):
 
-`User_Alias INSTALL = fulano, ciclano,`**`beltrano`**
+> `User_Alias INSTALL = fulano, ciclano,`**`beltrano`**
 
 Isto feito, o usuário "`beltrano`" conseguirá instalar pacotes usando o comando `pkg` da mesma forma que o `apt`:
 ```
