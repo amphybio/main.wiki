@@ -25,7 +25,7 @@ O Ubuntu utiliza o sistema de usuários padrão do Linux, com comandos derivados
 
 ## Gerenciamento
 
-### Adicionar um usuário – [`adduser.conf`](https://github.com/amphybio/sysadmin/commits/master/each-server/adduser.conf)
+### Adicionar um usuário – [`adduser.conf`](https://github.com/amphybio/sysadmin/blob/master/each-server/adduser.conf)
 Um administrador (usuário no grupo `sudo`) precisa executar o comando:
 ```
 $ sudo adduser <username>
@@ -38,23 +38,54 @@ O programa mostrará uma série de _prompts_ para inserir as informações do no
 
 (*) Enviar a senha para o usuário e pedir para ele substituí-la após o primeiro login usando o comando `passwd`.
 
-### Remover um usuário – [`deluser.conf`](https://github.com/amphybio/sysadmin/commits/master/each-server/deluser.conf)
+### Remover um usuário – [`deluser.conf`](https://github.com/amphybio/sysadmin/blob/master/each-server/deluser.conf)
 Executar o comando:
 ```
 $ sudo deluser <username>
 ```
 Por padrão, o diretório principal do usuário (`/home/<username>`) é removido após ser feito um backup dos arquivos para `/home/.backup/`. [[sysadmin/commit/7a076ac](https://github.com/amphybio/sysadmin/commit/7a076ac)]
 
-### [TODO] Trocar uma senha perdida
+### Trocar uma senha perdida
+Se um usuário perder sua senha, um administrador deve executar este comando para definir uma nova:
+```
+$ sudo passwd <username>
+```
 
 ### Referências
 * Ubuntu Server Guide – [User Management](https://help.ubuntu.com/18.04/serverguide/user-management.html)
 * _Debian Administrator's Handbook_ – [User and Group Databases](https://www.debian.org/doc/manuals/debian-handbook/sect.user-group-databases.en.html) ([português](https://www.debian.org/doc/manuals/debian-handbook/sect.user-group-databases.pt-br.html)) e [Creating Accounts](https://www.debian.org/doc/manuals/debian-handbook/sect.creating-accounts.en.html) ([português](https://www.debian.org/doc/manuals/debian-handbook/sect.creating-accounts.pt-br.html))
 * Debian Wiki – [UsersAndGroups](https://wiki.debian.org/UsersAndGroups)
 
-## [TODO] Permissões
+## Permissões
+Os sistemas Unix controlam as permissões de acessos a arquivos, de execução de programas e de utilização de recursos do sistema (ex.: rede) por meio do identificador de usuário (UID) e o de grupo de usuários (GID). Todo processo está associado a um UID e um GID, geralmente pertencentes ao usuário que o iniciou. Além disso, todo arquivo ou diretório é de propriedade de um usuário e um grupo, além de possuir bits de permissão que habilitam seu acesso, modificação e execução por terceiros.
+
+Em distribuições derivadas do Debian (ex.: Ubuntu) por padrão, usuários são atribuídos a um grupo próprio com o mesmo nome, mas podem ser adicionados a grupos extras. No Ubuntu, especificamente, o superusuário `root` (que tem permissão para fazer qualquer coisa no sistema) está desativado, o que significa que não é possível fazer login diretamente como `root` ou usando o comando `su`. No lugar disso, para executar tarefas que necessitam de privilégios de administrador, utiliza-se o comando `sudo`.
+
+### Permissão para instalar programas ([`sudoers`](https://manpages.ubuntu.com/manpages/bionic/en/man5/sudoers.5.html))
+Um usuário no grupo `sudo` consegue instalar programas e outros pacotes usando o comando `apt`. Uma alternativa para permitir que o usuário faça o mesmo sem ter acesso a todo o sistema é adicioná-lo a uma lista de permissão para execução de um comando específico. Como o comando `apt` pode ser perigoso —principalmente para pessoas inexperientes—, temos um script chamado [**`pkg`**](https://github.com/amphybio/sysadmin/blob/master/each-server/bin/pkg) que implementa uma versão restrita do `apt`, executando a instalação de pacotes mas não a desinstalação por exemplo.
+
+Um administrador deve adicioná-lo à lista `INSTALL` no arquivo [`/etc/sudoers`](https://github.com/amphybio/sysadmin/blob/master/each-server/sudoers):
+
+`User_Alias INSTALL = fulano, ciclano,`**`beltrano`**
+
+Isto feito, o usuário "`beltrano`" conseguirá instalar pacotes usando o comando `pkg` da mesma forma que o `apt`:
+```
+$ sudo pkg install <package>...
+```
+
+### Permissão para executar comandos como superusuário (`root`)
+Para poder executar comandos como superusuário usando `sudo`, é preciso fazer parte do grupo também chamado `sudo`. Um administrador pode adicionar um novo usuário ao grupo com o comando:
+```
+$ sudo adduser <username> sudo
+```
+Da mesma forma, para retirar os privilégios de administrador de um usuário usa-se:
+```
+$ sudo deluser <username> sudo
+```
 
 ### Referências
+* Wikipédia – [Identificador de usuário](https://pt.wikipedia.org/wiki/Identificador_de_usu%C3%A1rio)
+* Linux Journey – [Permissions](https://linuxjourney.com/lesson/file-permissions)
 * Ubuntu Community Wiki – [RootSudo](https://help.ubuntu.com/community/RootSudo) e [Sudoers](https://help.ubuntu.com/community/Sudoers)
 
 ## Recursos de hardware
