@@ -1,11 +1,23 @@
-Links relevant to the administration of AMPhyBio Lab machines and network.
+The computer systems administration tasks are performed by members of the [sysadmin team](https://github.com/orgs/amphybio/teams/sysadmin).
 
-* [GitHub team](https://github.com/orgs/amphybio/teams/sysadmin) → requests and discussions
-* [GitHub kanban](https://github.com/orgs/amphybio/projects/3) → pending tasks
-* [Config files repository](https://github.com/amphybio/sysadmin)
+- Relevant information should be registered on:
+    - _this_ and [linked wiki pages](#sysadmin-wiki-pages);
+    - files archived in the [`sysadmin`](https://github.com/amphybio/sysadmin) repository.
+- Plans and discussions are in:
+    - [GitHub issues](https://github.com/amphybio/main/issues) → **requests** and discussions for specific tasks
+    - [GitHub team discussions](https://github.com/orgs/amphybio/teams/sysadmin) → general discussions
+    - [GitHub projects](https://github.com/orgs/amphybio/projects/3) → pending tasks kanban
 
-## Wiki pages
-[[EACH server setup]]
+## Sysadmin wiki pages
+- [Applications available](Applications-available)
+- [EACH laboratory](EACH-laboratory)
+  - [desktops setup](EACH-desktops-setup)
+  - [network setup](EACH-network-setup)
+  - [server setup](EACH-server-setup)
+- [CTO Icesp laboratory](CTO-Icesp)
+- [GitHub organization settings](GitHub-organization)
+- [Mailing list settings](Mailing-list)
+- [Google calendar settings](Google-calendar)
 
 ## Resources
 * [Linux Journey](https://linuxjourney.com) → great short tutorials for Linux
@@ -13,3 +25,7 @@ Links relevant to the administration of AMPhyBio Lab machines and network.
 * [Red Hat Enterprise Linux documentation](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux) → in depth guides for administration tasks
 * [Arch Linux wiki](https://wiki.archlinux.org)
 * [Debian project wiki](https://wiki.debian.org)
+
+---
+
+[[https://lumecloud.com/wp-content/uploads/2017/07/No-Praise-Meme.jpg]]
