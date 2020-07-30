@@ -34,7 +34,7 @@ $ scp script.py username@143.107.58.80:script.py
 
 As with the `ssh` command, you'll be prompted for your password. A more complicated example: to copy a file `output.txt` from a directory called `Simulation` inside your home directory at the server to the `Desktop` directory at your local machine, you would use a command like this _in the local machine_:
 ```
-$ ssh username@143.107.58.80:Simulation/output.txt ~/Desktop/
+$ scp username@143.107.58.80:Simulation/output.txt ~/Desktop/
 ```
 
 See [`man scp`](https://manpages.ubuntu.com/manpages/man1/scp.1.html) for more information.
