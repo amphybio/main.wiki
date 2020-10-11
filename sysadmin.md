@@ -9,11 +9,11 @@ The computer systems administration tasks are performed by members of the [sysad
     - [GitHub projects](https://github.com/orgs/amphybio/projects/3) → pending tasks kanban
 
 ## Sysadmin wiki pages
-- [Applications available](Applications-available)
 - [EACH laboratory](EACH-laboratory)
   - [desktops setup](EACH-desktops-setup)
   - [network setup](EACH-network-setup)
   - [server setup](EACH-server-setup)
+  - [server available applications](EACH-server-apps)
 - [CTO Icesp laboratory](CTO-Icesp)
 - [GitHub organization settings](GitHub-organization)
 - [Mailing list settings](Mailing-list)
