@@ -1,1 +1,1 @@
-Basic turotial: [[https://www.ssh.com/ssh/command]]
+Basic tutorial: [[https://www.ssh.com/ssh/command]]
