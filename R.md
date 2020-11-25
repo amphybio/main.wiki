@@ -91,6 +91,21 @@ No caso particular em que um dos operandos é uma variável com um único elemen
 > x > 7
 [1] FALSE FALSE FALSE FALSE FALSE FALSE FALSE  TRUE  TRUE  TRUE
 ```
+Muitas funções também se aplicam a elementos individuais do argumento ou a pares de elementos dos argumentos, ou computam um resultado sumário de todos os elementos:
+```R
+> (x <- rnorm(5))
+[1]  0.9737418 -0.8054064 -1.9188114  0.8214147 -1.4301479
+> abs(x)
+[1] 0.9737418 0.8054064 1.9188114 0.8214147 1.4301479
+> mean(x)
+[1] -0.4718418
+> (s1 <- LETTERS[1:5])
+[1] "A" "B" "C" "D" "E"
+> (s2 <- letters[1:5])
+[1] "a" "b" "c" "d" "e"
+> paste0(s1, s2)
+[1] "Aa" "Bb" "Cc" "Dd" "Ee"
+```
 
 #### Índices e sequências
 
