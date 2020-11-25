@@ -8,8 +8,8 @@ Esta seção lista características particulares da linguagem R para quem possui
 
 #### Sitaxe básica
 A sintaxe do R é muito inspirada na da linguagem C, com algumas diferenças importantes:
-- Semlhante a C, em R usa-se chaves (`{}`), ponto-e-vírgula (`;`) e quebras de linha para delimitar expressões e blocos de código;
-- O operador de atribuição é a "seta para esquerda" (`<-`), mas o símbolo de igual (`=`) também é válido;
+- Semelhante a C, em R usa-se chaves (`{}`), ponto-e-vírgula (`;`) e quebras de linha para delimitar expressões e blocos de código;
+- O operador de atribuição é a "seta para esquerda" (`<-`), mas o símbolo de igual (`=`) também pode ser usado;
 - Como em outras linguagens interpretadas, o marcador de comentários é a cerquilha ou "jogo-da-velha" (`#`);
 - Além de letras, dígitos e underline (`_`), nomes podem incluir pontos (`.`). Exemplo: `Eis_1_nome.valido...` —note que os três pontos no final fazem parte do nome, não são reticências;
 - Índices são contados a partir de 1, e não de 0.
