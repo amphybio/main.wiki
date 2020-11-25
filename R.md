@@ -53,8 +53,8 @@ Uma peculiaridade em R é que _não existem variáveis escalares_! **Os objetos 
 O que parecem ser valores individuais são na verdade vetores de comprimento 1 "disfarçados". Isso pode ser verificado facilmente numa sessão interativa do R:
 
 ```R
-> print(17)           # O número 1 impresso entre colchetes indica o índice do valor '17' no vetor
-[1] 17
+> print(42)           # O número 1 impresso entre colchetes indica o índice do valor '42' no vetor
+[1] 42
 > length("Universe")  # O comprimento se refere ao vetor de strings de texto, não ao texto em si
 [1] 1
 > is.vector(FALSE)    # TRUE e FALSE são vetores lógicos com um único elemento, verdadeiro ou falso
