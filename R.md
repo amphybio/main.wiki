@@ -54,11 +54,11 @@ O que parecem ser valores individuais são na verdade vetores de comprimento 1 "
 
 ```R
 > print(42)           # O número 1 impresso entre colchetes indica o índice do valor '42' no vetor
-[1] 42
+ [1] 42
 > length("Universe")  # O comprimento se refere ao vetor de strings de texto, não ao texto em si
-[1] 1
+ [1] 1
 > is.vector(FALSE)    # TRUE e FALSE são vetores lógicos com um único elemento, verdadeiro ou falso
-[1] TRUE
+ [1] TRUE
 ```
 
 ### Operações e funções vetorizadas ###
@@ -80,31 +80,31 @@ Aplicar uma operação vetorizada a duas variáveis de mesmo comprimento _n_ sig
 Quando uma das variáveis tem menos elementos, ela é "reciclada" quantas vezes necessário para atingir a extensão da outra e então a operação é aplicada:
 ```R
 > (y <- -1:1)
-[1] -1  0  1
+ [1] -1  0  1
 > x*y
-[1]  -1   0   3  -4   0   6  -7   0   9 -10
+ [1]  -1   0   3  -4   0   6  -7   0   9 -10
 ```
 No caso particular em que um dos operandos é uma variável com um único elemento ou um literal, a operação é feita entre esse valor e todos os elementos do outro operando:
 ```R
 > 2**x
-[1]    2    4    8   16   32   64  128  256  512 1024
+ [1]    2    4    8   16   32   64  128  256  512 1024
 > x > 7
-[1] FALSE FALSE FALSE FALSE FALSE FALSE FALSE  TRUE  TRUE  TRUE
+ [1] FALSE FALSE FALSE FALSE FALSE FALSE FALSE  TRUE  TRUE  TRUE
 ```
 Muitas funções também se aplicam a elementos individuais do argumento ou a pares de elementos dos argumentos, ou computam um resultado sumário de todos os elementos:
 ```R
-> (x <- rnorm(5))
-[1]  0.9737418 -0.8054064 -1.9188114  0.8214147 -1.4301479
-> abs(x)
-[1] 0.9737418 0.8054064 1.9188114 0.8214147 1.4301479
-> mean(x)
-[1] -0.4718418
+> (z <- rnorm(5))
+ [1]  0.9737418 -0.8054064 -1.9188114  0.8214147 -1.4301479
+> abs(z)
+ [1] 0.9737418 0.8054064 1.9188114 0.8214147 1.4301479
+> mean(z)
+ [1] -0.4718418
 > (s1 <- LETTERS[1:5])
-[1] "A" "B" "C" "D" "E"
+ [1] "A" "B" "C" "D" "E"
 > (s2 <- letters[1:5])
-[1] "a" "b" "c" "d" "e"
+ [1] "a" "b" "c" "d" "e"
 > paste0(s1, s2)
-[1] "Aa" "Bb" "Cc" "Dd" "Ee"
+ [1] "Aa" "Bb" "Cc" "Dd" "Ee"
 ```
 
 ### Índices e sequências ###
@@ -129,9 +129,69 @@ Seleção | Resultado
 
 #### Nomes
 Elementos de vetores ou listas, linhas e colunas de tabelas ou matrizes, entre outros, podem receber nomes (rótulos de texto) e ser indexados por eles. Alguns exemplos para vetores:
-
+```R
+> names(x) <- LETTERS[x]; x
+ A  B  C  D  E  F  G  H  I  J
+ 1  2  3  4  5  6  7  8  9 10
+> x['H']
+H
+8
+> names(x)[1:3] <- c('X', 'Y', 'Z'); x
+ X  Y  Z  D  E  F  G  H  I  J
+ 1  2  3  4  5  6  7  8  9 10
+> x[names(x) %in% c('A','E','I','O','U')]
+ E  I
+ 5  9
+```
 
 #### Listas – `list`
+Listas são como vetores, mas contêm objetos ao invés de valores dos tipos básicos. Os objetos de uma lista podem ser de classes diferentes, e podem até ser outras listas. A sintaxe para manipulação de listas é análoga à para vetores:
+```R
+> ( a <- list(rnorm(3), FALSE, words=c('spam', 'eggs')) )
+[[1]]
+[1]  0.28417084  0.20163606 -0.01466291
+
+[[2]]
+[1] FALSE
+
+$words
+[1] "spam" "eggs"
+
+> a[2:3]
+[[1]]
+[1] FALSE
+
+$words
+[1] "spam" "eggs"
+
+> a[-length(a)]
+[[1]]
+[1]  0.28417084  0.20163606 -0.01466291
+
+[[2]]
+[1] FALSE
+```
+Note que **o seletor colchete simples (`[]`) sempre produz uma lista** para objetos da classe `list`. Para extrair um _elemento_ de uma lista use o seletor colchete duplo (`[[]]`):
+```R
+> print(a[1]); class(a[1])
+[[1]]
+[1]  0.28417084  0.20163606 -0.01466291
+
+[1] "list"
+> print(a[[1]]); class(a[[1]])
+[1]  0.28417084  0.20163606 -0.01466291
+[1] "numeric"
+> a[['words']][1]
+[1] "spam"
+```
+Listas também permitem indexação por nome com o seletor especial cifrão (`$`), em que o nome do elemento é escrito sem aspas (se for um nome de variável válido):
+```R
+> a$words
+[1] "spam" "eggs"
+> a$words[1] <- 'ham'; a$words
+[1] "ham"  "eggs"
+> a$fourth_element <- "Some new content for an old list."
+```
 
 #### Tabelas – `data.frame`
 
