@@ -79,7 +79,6 @@ Aplicar uma operação vetorizada a duas variáveis de mesmo comprimento _n_ sig
 ```
 Quando uma das variáveis tem menos elementos, ela é "reciclada" quantas vezes necessário para atingir a extensão da outra e então a operação é aplicada:
 ```R
-> x <- 1:10
 > (y <- -1:1)
 [1] -1  0  1
 > x*y
@@ -87,11 +86,10 @@ Quando uma das variáveis tem menos elementos, ela é "reciclada" quantas vezes 
 ```
 No caso particular em que um dos operandos é um literal (vetor de comprimento 1), a operação é feita entre esse valor e todos os elementos do outro operando:
 ```R
-> x <- 11:16
-> x**3
-[1] 1331 1728 2197 2744 3375 4096
-> x > 13
-[1] FALSE FALSE FALSE  TRUE  TRUE  TRUE
+> 2**x
+ [1]    2    4    8   16   32   64  128  256  512 1024
+> x > 7
+ [1] FALSE FALSE FALSE FALSE FALSE FALSE FALSE  TRUE  TRUE  TRUE
 ```
 
 #### Índices e sequências
