@@ -14,7 +14,7 @@ A sintaxe do R é muito inspirada na da linguagem C, com algumas diferenças imp
 - Além de letras, dígitos e underline (`_`), nomes podem incluir pontos (`.`). Exemplo: `eis_1.Nome__valido`;
 - Índices são contados a partir de 1, e não de 0.
 
-Exemplo de programa completo em R que calcula o enésimo número de Fibonacci de forma recursiva:
+Abaixo está um programa completo em R que calcula o enésimo número de Fibonacci de forma recursiva:
 ```R
 #!/usr/bin/Rscript --vanilla
 args <- commandArgs(trailingOnly=TRUE)
