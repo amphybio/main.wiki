@@ -84,7 +84,7 @@ Quando uma das variáveis tem menos elementos, ela é "reciclada" quantas vezes 
 > x*y
 [1]  -1   0   3  -4   0   6  -7   0   9 -10
 ```
-No caso particular em que um dos operandos é um literal (vetor de comprimento 1), a operação é feita entre esse valor e todos os elementos do outro operando:
+No caso particular em que um dos operandos é uma variável com um único elemento ou um literal, a operação é feita entre esse valor e todos os elementos do outro operando:
 ```R
 > 2**x
 [1]    2    4    8   16   32   64  128  256  512 1024
