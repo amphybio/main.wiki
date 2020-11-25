@@ -33,7 +33,7 @@ fib_x <- fib(x)
 cat("Fibonacci(", x, ") =", fib_x, "\n")
 ```
 
-Para testar, basta salvá-lo como o arquivo `fibonacci.R` e executá-lo com o comando `Rscript`:
+Para testar, basta salvá-lo como o arquivo `fibonacci.R` e executá-lo com o comando **`Rscript`**:
 
     $ Rscript fibonacci.R 17
     Fibonacci( 17 ) = 1597
