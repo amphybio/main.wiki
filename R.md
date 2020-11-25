@@ -107,7 +107,29 @@ Muitas funções também se aplicam a elementos individuais do argumento ou a pa
 [1] "Aa" "Bb" "Cc" "Dd" "Ee"
 ```
 
-#### Índices e sequências
+### Índices e sequências ###
+
+É possível extrair subconjuntos de objetos como vetores usando o seletor colchete simples (`[]`). Como já ressaltado, **a indexação inicia por 1** e, portanto, o índice do último elemento do vetor `x` é sempre `length(x)`. Os próprios índices são vetores e o R permite muitas formas de indexação. Se o vetor índice é composto por:
+- _inteiros positivos_, os elementos nas posições correspondentes são selecionados (um elemento pode ser incluído mais de uma vez);
+- _inteiros negativos_, os elementos nas posições correspondentes são **excluídos** do vetor retornado;
+- _valores lógicos_ (`TRUE`, `FALSE`), os elementos cujas posições correspondentes são `TRUE` no vetor índice são selecionados;
+- _strings de texto_, os elementos cujos nomes correspondem aos elementos do índice são retornados (também, podem ser mais de uma vez).
+
+Seleção | Resultado
+-|-
+`x[2]` | 2º elemento de `x`
+`x[length(x)]` | último elemento de `x`
+`x[1:5]` | 5 primeiros elementos de `x`
+`x[c(1, 4, 5, 1)]` | vetor com elementos 1, 4, 5 e 1 (repetido)
+`x[-1]` | cópia de `x` sem o 1º elemento
+`x[-(5:9)]` | todos os elementos de `x` com exceção do 5º ao 9º
+`x[c(TRUE, FALSE, TRUE)]` | 1º e 3º elementos de `x` (se `x` tem comprimento 3)
+`x[x > 0]` | elementos de `x` com valor positivo (`x > 0` produz um vetor booleano)
+`x[c('A', 'E')]` | vetor contendo os 2 elementos cujos nomes em `x` são `'A'` e `'E'`
+
+#### Nomes
+Elementos de vetores ou listas, linhas e colunas de tabelas ou matrizes, entre outros, podem receber nomes (rótulos de texto) e ser indexados por eles. Alguns exemplos para vetores:
+
 
 #### Listas – `list`
 
