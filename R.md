@@ -6,7 +6,7 @@ A Fundação R (_R Foundation_) mantém um extenso repositório de pacotes (bibl
 
 Esta seção lista características particulares da linguagem R para quem possui alguma experiência com outras linguagens como C, Java, [Python](/amphybio/main/wiki/Python) ou mesmo Bash. Para explicações mais completas, veja os tutoriais e livros apontados em Referências.
 
-#### Sitaxe básica
+### Sitaxe básica ###
 A sintaxe do R é muito inspirada na da linguagem C, com algumas diferenças importantes:
 - Semelhante a C, em R usa-se chaves (`{}`), ponto-e-vírgula (`;`) e quebras de linha para delimitar expressões e blocos de código;
 - O operador de atribuição é a "seta para esquerda" (`<-`), mas o símbolo de igual (`=`) também pode ser usado;
@@ -38,7 +38,7 @@ Para testar, basta salvá-lo como o arquivo `fibonacci.R` e executá-lo com o co
     $ Rscript fibonacci.R 17
     Fibonacci( 17 ) = 1597
     
-#### Vertores são fundamentais
+### Vertores são fundamentais ###
 Uma peculiaridade em R é que _não existem variáveis escalares_! **Os objetos mais simples são vetores dos tipos básicos**, ou seja, sequências de valores do mesmo tipo —equivalentes a _arrays_ em C. Os tipos básicos são seis:
 
 `typeof()` | Representa      | Exemplo de valores literais
@@ -50,7 +50,7 @@ Uma peculiaridade em R é que _não existem variáveis escalares_! **Os objetos 
 `character`| texto           | `'12'`, `"texto"`, `'π ≈ 3.14'`, `""`
 `raw`      | byte "nu"       | (não possui)
 
-O que parecem ser valores individuais são na verdade vetores de comprimento 1 "disfarçados". Isso pode ser verificado facilmente numa sessão interativa do R:
+O que parecem ser valores individuais são na verdade vetores de comprimento 1 "disfarçados". Isso pode ser verificado numa sessão interativa do R:
 
 ```R
 > print(42)           # O número 1 impresso entre colchetes indica o índice do valor '42' no vetor
@@ -61,7 +61,38 @@ O que parecem ser valores individuais são na verdade vetores de comprimento 1 "
 [1] TRUE
 ```
 
-#### Operações e funções vetorizadas
+### Operações e funções vetorizadas ###
+
+A razão para os objetos básicos serem vetores é que, por ser primariamente uma ferramenta para análise de dados, R é uma linguagem **orientada à computação vetorizada**. Essa característica, além de permitir uma implementação eficiente das operações em seu código compilado, lhe dá grande expressividade e concisão. Já existe uma função `var()` que calcula a variância de uma lista de números mas, se não existisse, ela poderia ser definida de forma muito simples:
+```R
+my_var <- function(X) sum((X - mean(X))^2) / (length(X) - 1)
+```
+
+Aplicar uma operação vetorizada a duas variáveis de mesmo comprimento _n_ significa aplicar o operador entre cada _i_-ésimo elemento da primeira variável e _i_-ésimo elemento da segunda, retornando um vetor com os _n_ resultados da operação:
+```R
+> (x <- 1:10)
+ [1]  1  2  3  4  5  6  7  8  9 10
+> (y <- 10:19)
+ [1] 10 11 12 13 14 15 16 17 18 19
+> x + y
+ [1] 11 13 15 17 19 21 23 25 27 29
+```
+Quando uma das variáveis tem menos elementos, ela é "reciclada" quantas vezes necessário para atingir a extensão da outra e então a operação é aplicada:
+```R
+> x <- 1:10
+> (y <- -1:1)
+[1] -1  0  1
+> x*y
+[1]  -1   0   3  -4   0   6  -7   0   9 -10
+```
+No caso particular em que um dos operandos é um literal (vetor de comprimento 1), a operação é feita entre esse valor e todos os elementos do outro operando:
+```R
+> x <- 11:16
+> x**3
+[1] 1331 1728 2197 2744 3375 4096
+> x > 13
+[1] FALSE FALSE FALSE  TRUE  TRUE  TRUE
+```
 
 #### Índices e sequências
 
