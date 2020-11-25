@@ -4,7 +4,7 @@ A Fundação R (_R Foundation_) mantém um extenso repositório de pacotes (bibl
 
 ## Linguagem ##
 
-Esta seção lista características particulares da linguagem R para quem já tem alguma experiência com outras linguagens como C, Java, [[Python]] ou mesmo Bash. Para explicações mais completas, veja os tutoriais e livros apontados em Referências.
+Esta seção lista características particulares da linguagem R para quem já tem alguma experiência com outras linguagens como C, Java, [Python](/amphybio/main/wiki/Python) ou mesmo Bash. Para explicações mais completas, veja os tutoriais e livros apontados em Referências.
 
 #### Sitaxe básica
 A sintaxe do R é muito inspirada na da linguagem C, com algumas diferenças importantes:
@@ -33,14 +33,45 @@ fib_x <- fib(x)
 cat("Fibonacci(", x, ") =", fib_x, "\n")
 ```
 
-#### Tudo são vetores
-Ao contrário do que pode parecer, não existem valores individuais em R! **Os objetos mais simples são vetores dos tipos básicos.**
+Para testar, basta salvá-lo como o arquivo `fibonacci.R` e executá-lo com o comando `Rscript`:
 
+    $ Rscript fibonacci.R 17
+    Fibonacci( 17 ) = 1597
+    
+#### Vertores são fundamentais
+Uma peculiaridade em R é que _não existem variáveis escalares_! **Os objetos mais simples são vetores dos tipos básicos**, ou seja, sequências de valores do mesmo tipo —equivalentes a _arrays_ em C. Os tipos básicos são seis:
 
+`typeof()` | Representa      | Exemplo de valores literais
+-----------|-----------------|-------------------
+`logical`  | booleano        | `TRUE`, `FALSE`
+`integer`  | número inteiro  | `12L`, `-1L`
+`double`   | número real     | `12`, `12.0`, `5e-3`, `0.005`
+`complex`  | número complexo | `12+0i`, `-4+3i`
+`character`| texto           | `'12'`, `"texto"`, `'π ≈ 3.14'`, `""`
+`raw`      | byte "nu"       | (não possui)
 
+O que parecem ser valores individuais são na verdade vetores de comprimento 1 "disfarçados". Isso pode ser verificado facilmente numa sessão interativa do R:
 
+```R
+> print(17)           # O número 1 impresso entre colchetes indica o índice do valor '17' no vetor
+[1] 17
+> length("Universe")  # O comprimento se refere ao vetor de strings de texto, não ao texto em si
+[1] 1
+> is.vector(FALSE)    # TRUE e FALSE são vetores lógicos com um único elemento, verdadeiro ou falso
+[1] TRUE
+```
 
+#### Operações e funções vetorizadas
 
+#### Índices e sequências
+
+#### Listas – `list`
+
+#### Tabelas – `data.frame`
+
+#### Outros objetos n-dimensionais
+
+#### `NA`, `NaN`, `NULL`, `missing()`
 
 
 
