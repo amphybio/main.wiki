@@ -87,9 +87,9 @@ Quando uma das variáveis tem menos elementos, ela é "reciclada" quantas vezes 
 No caso particular em que um dos operandos é um literal (vetor de comprimento 1), a operação é feita entre esse valor e todos os elementos do outro operando:
 ```R
 > 2**x
- [1]    2    4    8   16   32   64  128  256  512 1024
+[1]    2    4    8   16   32   64  128  256  512 1024
 > x > 7
- [1] FALSE FALSE FALSE FALSE FALSE FALSE FALSE  TRUE  TRUE  TRUE
+[1] FALSE FALSE FALSE FALSE FALSE FALSE FALSE  TRUE  TRUE  TRUE
 ```
 
 #### Índices e sequências
