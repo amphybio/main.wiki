@@ -18,5 +18,7 @@
 
 [Python](/amphybio/main/wiki/Python)
 
+[R](/amphybio/main/wiki/R)
+
 ## References
 [Inference](/amphybio/main/wiki/Inference)
