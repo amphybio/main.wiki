@@ -65,7 +65,7 @@ O que parecem ser valores individuais são na verdade vetores de comprimento 1 "
 
 A razão para os objetos básicos serem vetores é que, por ser primariamente uma ferramenta para análise de dados, R é uma linguagem **orientada à computação vetorizada**. Essa característica, além de permitir uma implementação eficiente das operações em seu código compilado, lhe dá grande expressividade e concisão. Já existe uma função `var()` que calcula a variância de uma lista de números mas, se não existisse, ela poderia ser definida de forma muito simples:
 ```R
-my_var <- function(X) sum((X - mean(X))^2) / (length(X) - 1)
+var <- function(X) sum((X - mean(X))^2) / (length(X) - 1)
 ```
 
 Aplicar uma operação vetorizada a duas variáveis de mesmo comprimento _n_ significa aplicar o operador entre cada _i_-ésimo elemento da primeira variável e _i_-ésimo elemento da segunda, retornando um vetor com os _n_ resultados da operação:
