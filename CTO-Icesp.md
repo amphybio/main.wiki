@@ -10,6 +10,8 @@ O Centro de Investigação Translacional em Oncologia (**CTO**) do Instituto do 
 * Secretária do CTO: **Cris**tiane Landim de Lana - cristiane.lana (at) hc.fm.usp.br - 3893-**3029**
 * Help desk da **TI**: 3893-**3000**
   * problemas de rede: 3893-**3839**
+  * e-mail: ti.?????@icesp.org
+
 * Sala dos PCs (Sala de Estudos/Workstations): 3893-**3552**
   * para solicitação no help desk: sala **nº 59**
 
