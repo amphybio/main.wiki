@@ -8,7 +8,7 @@ The list of authorized keys for git is constructed from the users' lists of auth
 
     $ ssh-copy-id user@143.107.58.80
 
-> **Note:** Any time `user` appears in a command, it must be substituted by your username in the server.
+> **Note:** Any time `user` appears in a command, it must be substituted by your username _on the server_.
 
 **Wait for about a minute** for the server to update the list of authorized keys for git, then try to clone the repository `main` to your machine:
 
