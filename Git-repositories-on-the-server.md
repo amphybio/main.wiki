@@ -2,7 +2,7 @@
 
 ### 1. Getting access permission
 
-For you to gain access to the git repositories in the server, it's necessary to add your public cryptographic key (ex.: RSA public key) to the list of authorized keys in the server.  If you don't know how to use public-private authentication, check [this article](https://serverpilot.io/docs/how-to-use-ssh-public-key-authentication/) first.
+For you to gain access to the [git](/amphybio/main/wiki/git) repositories in the server, it's necessary to add your public cryptographic key (ex.: RSA public key) to the list of authorized keys in the server.  If you don't know how to use public-private authentication, check [this article](https://serverpilot.io/docs/how-to-use-ssh-public-key-authentication/) first.
 
 The list of authorized keys for git is constructed from the users' lists of authorized keys. Therefore, you just need to add your public key —for example, the file named `id_rsa.pub` inside the `~/.ssh/` directory of your personal computer— to your user's `~/.ssh/authorized_keys` file on the EACH server. It can be achieved with this command:
 
