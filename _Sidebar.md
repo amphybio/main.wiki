@@ -7,6 +7,8 @@
 
 [Server access](/amphybio/main/wiki/Server-access)
 
+[Git on the server](/amphybio/main/wiki/Git-repositories-on-the-server)
+
 ## Tools
 [Command-line](/amphybio/main/wiki/Command-line-basics)
 
