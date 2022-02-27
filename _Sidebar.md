@@ -3,8 +3,6 @@
 
 [CTO Icesp](/amphybio/main/wiki/CTO-Icesp)
 
-[Ongoing projects](/amphybio/main/wiki/Ongoing-projects)
-
 [Server access](/amphybio/main/wiki/Server-access)
 
 [Git on the server](/amphybio/main/wiki/Git-repositories-on-the-server)
