@@ -1,0 +1,47 @@
+_Read this article in English [[Server access]]_
+
+---
+
+O Laboratório AMPhyBio possui dois servidores dedicados, chamados de _[eve](https://flybase.org/reports/FBgn0000606.html)_ e _[antp](https://flybase.org/reports/FBgn0260642.html)_, que estão localizados fisicamente na EACH-USP e são acessíveis pela Internet via seu **endereço IP público** compartilhado: **`143.107.58.80`**. Eles podem ser utilizados para trabalho remoto ou para executar trabalhos computacionalmente intensivas. O principal método de acesso é por uma conexão de terminal via **Secure Shell (SSH)**, mas outras formas (ex.: RStudio Server ou JupyterLab usando um navegador web) podem ser configurados se houver necessidade. Aplicações gráficas podem ser executadas pelo SSH com _X forwarding_.
+
+
+# Criação de conta
+1. Peça para algum membro do "time" [sysadmin](https://github.com/orgs/amphybio/teams/sysadmin/members) criar uma conta de usuário para você;
+1. Se sua conta for criada com uma senha aleatória, faça login pela primeira vez e altere sua senha com o comando:
+```
+$ passwd
+```
+
+# Acesso com SSH
+As versões mais recentes dos principais sistemas operacionais vêm com um _cliente OpenSSH_ pré-instalado por padrão —incluindo o Windows, no qual ele só precisa [ser ativado](https://winaero.com/blog/enable-openssh-client-windows-10/).
+
+Para conectar-se a qualquer dos servidores, você precisá criar e registrar **suas credenciais criptográficas**. O _servidor SSH_ do _eve_ e do _antp_ está configurado para autenticar usuários usando pares de chaves criptográficas público-privadas.
+
+## Gerando seu par de chaves
+1. Abra um terminal ou prompt de comando (Windows);
+1. Execute o comando abaixo para gerar as chaves RSA:
+    ```
+    $ ssh-keygen
+    ```
+1. Será solicitado um nome para os arquivos contendo as chaves criadas e a pasta onde eles serão armazenados —selecione a opção padrão pressionando `Enter`. O arquivo da chave privada não tem extensão no nome, já o da chave pública receberá a extensão `.pub` ;
+1. A seguir, escolha uma **senha forte** para proteger o acesso à sua chave privada;
+1. Se tudo estiver correto, será exibido um _fingerprint_ da chave pública gerada.
+
+
+## Registrando sua primeira chave pública nos servidores
+Envie o arquivo contendo sua _chave pública_ (localização padrão: `/home/username/.ssh/id_rsa.pub`) por e-mail para um sysadmin solicitando seu registro. Após a primeira chave ser configurada, você poderá registrar chaves extras por conta própria. 
+
+## Acessando os servidores
+O servidor _eve_ é acessado pelo endereço IP `143.107.58.80` usando a porta padrão do SSH (porta `22`). O servidor _antp_ é acessado pelo o mesmo endereço, mas usando uma porta alternativa: **`2222`**.
+
+Para **conectar-se ao _eve_**, abra uma janela de terminal e use o comando `ssh` com o _seu nome de usuário no servidor_ e o endereço IP conforme o exemplo:
+```
+$ ssh username@143.107.58.80
+```
+
+Para **conectar-se ao _antp_**, é necessário passar o número da porta `2222` como opção para o comando `ssh`:
+```
+$ ssh -p 2222 username@143.107.58.80
+```
+
+Para aprender mais sobre o comando `ssh`, este tutorial será útil: https://www.ssh.com/academy/ssh/command.
