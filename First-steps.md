@@ -8,7 +8,7 @@ By the time you have your account you should send a request to the GitHub organi
 * [GitHub organization](/amphybio)
 * WhatsApp group
 * Ramos' shared calendars, **personal and public** (Google Calendar)
-* Server — it is located at EACH-USP and is [accessed by Secure Shell (SSH)](/amphybio/main/wiki/Server-access)
+* Servers — are located at EACH-USP and [accessed by Secure Shell (SSH)](/amphybio/main/wiki/Server-access)
 
 Please contact the group leader by email and ask him to add you in each one of them.
 
