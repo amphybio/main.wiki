@@ -3,7 +3,7 @@
 
 [CTO Icesp](/amphybio/main/wiki/CTO-Icesp)
 
-[Server access](/amphybio/main/wiki/Server-access)
+[Acesso aos servidores](/amphybio/main/wiki/Acesso-aos-servidores) ([Server access](/amphybio/main/wiki/Server-access))
 
 [Git on the server](/amphybio/main/wiki/Git-repositories-on-the-server)
 
