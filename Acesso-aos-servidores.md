@@ -24,7 +24,7 @@ Para conectar-se a qualquer dos servidores, você precisá criar e registrar **s
     $ ssh-keygen
     ```
 1. Será solicitado um nome para os arquivos contendo as chaves criadas e a pasta onde eles serão armazenados —selecione a opção padrão pressionando `Enter`. O arquivo da chave privada não tem extensão no nome, já o da chave pública receberá a extensão `.pub` ;
-1. A seguir, escolha uma **senha forte** para proteger o acesso à sua chave privada;
+1. A seguir, escolha uma **senha forte** para proteger a sua chave privada;
 1. Se tudo estiver correto, será exibido um _fingerprint_ da chave pública gerada.
 
 
@@ -34,14 +34,16 @@ Envie o arquivo contendo sua _chave pública_ (localização padrão: `/home/use
 ## Acessando os servidores
 O servidor _eve_ é acessado pelo endereço IP `143.107.58.80` usando a porta padrão do SSH (porta `22`). O servidor _antp_ é acessado pelo o mesmo endereço, mas usando uma porta alternativa: **`2222`**.
 
-Para **conectar-se ao _eve_**, abra uma janela de terminal e use o comando `ssh` com o _seu nome de usuário no servidor_ e o endereço IP conforme o exemplo:
+**Para conectar-se ao _eve_**, abra uma janela de terminal e use o comando `ssh` com o _seu nome de usuário no servidor_ e o endereço IP conforme o exemplo:
 ```
 $ ssh username@143.107.58.80
 ```
 
-Para **conectar-se ao _antp_**, é necessário passar o número da porta `2222` como opção para o comando `ssh`:
+**Para conectar-se ao _antp_**, é necessário passar o número da porta `2222` como opção para o comando `ssh`:
 ```
 $ ssh -p 2222 username@143.107.58.80
 ```
+
+---
 
 Para aprender mais sobre o comando `ssh`, este tutorial será útil: https://www.ssh.com/academy/ssh/command.
