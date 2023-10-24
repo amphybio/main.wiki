@@ -22,26 +22,28 @@ For connecting to any of the servers, you'll need to create and register **your 
     ```
     $ ssh-keygen
     ```
-1. You'll be prompted to insert a name for the files that will hold the created keys and the folder where they will be stored. The private key file has no name extension, while the public key one will receive a `.pub` extension;
-1. Then, choose a **strong password** to protect the access to your private key;
+1. You'll be prompted to insert a name for the files that will hold the created keys and the folder where they will be stored —press _Enter_ to accept the default location. The private key file has no name extension, while the public key one will receive a `.pub` extension;
+1. Then, choose a **strong password** to protect your private key;
 1. If everything went right, a _fingerprint_ of the generated public key will be displayed.
 
 ## Registering your first public key in the servers
 Send the file holding your _public key_ (default location: `/home/username/.ssh/id_rsa.pub`) by e-mail to a sysadmin asking it to be registered. After the first key is configured, you'll be able to register extra keys by yourself.
 
 ## Accessing the servers
-The _eve_ server is accessed by the IP address `143.107.58.80` using the standard SSH port (the port of number `22`). The _antp_ server is accessed by the same address, but using an alternative port: **`2222`**.
+The _eve_ server is accessed by the IP address `143.107.58.80` using the standard SSH port (the TCP port of number `22`). The _antp_ server is accessed by the same address, but using an alternative port: **`2222`**.
 
-To **connect to _eve_**, open a terminal window and use the `ssh` command with _your server's username_ and the IP address as follows:
+**To connect to _eve_**, open a terminal window and use the `ssh` command with _your server's username_ and the IP address as follows:
 ```
 $ ssh username@143.107.58.80
 ```
 
 You'll be prompted for your private key's password. If the connection is successful, you'll see a text banner with the server's information. You're now online!
 
-To **connect to _antp_**, it's necessary to pass the port number `2222` as an option to the `ssh` command:
+**To connect to _antp_**, it's necessary to pass the port number `2222` as an option to the `ssh` command:
 ```
 $ ssh -p 2222 username@143.107.58.80
 ```
+
+---
 
 If you want to learn more about the `ssh` command, this tutorial may be helpful: https://www.ssh.com/academy/ssh/command.
