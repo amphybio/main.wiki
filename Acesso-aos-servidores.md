@@ -2,7 +2,7 @@ _Read this article in English: [[Server access]]_
 
 ---
 
-O Laboratório AMPhyBio possui dois servidores dedicados, chamados de _[eve](https://flybase.org/reports/FBgn0000606.html)_ e _[antp](https://flybase.org/reports/FBgn0260642.html)_, que estão localizados fisicamente na EACH-USP e são acessíveis pela Internet via seu **endereço IP público** compartilhado: **`143.107.58.80`**. Eles podem ser utilizados para trabalho remoto ou para executar trabalhos computacionalmente intensivas. O principal método de acesso é por uma conexão de terminal via **Secure Shell (SSH)**, mas outras formas (ex.: RStudio Server ou JupyterLab usando um navegador web) podem ser configurados se houver necessidade. Aplicações gráficas podem ser executadas pelo SSH com _X forwarding_.
+O Laboratório AMPhyBio possui dois servidores dedicados, chamados de _[eve](https://flybase.org/reports/FBgn0000606.html)_ e _[antp](https://flybase.org/reports/FBgn0260642.html)_, que estão localizados fisicamente na EACH-USP e são acessíveis via Internet por seu **endereço IP público** compartilhado: **`143.107.58.80`**. Eles podem ser utilizados para trabalho remoto ou para executar trabalhos computacionalmente intensivas. O principal método de acesso é por uma conexão de terminal via **Secure Shell (SSH)**, mas outras formas (ex.: RStudio Server ou JupyterLab usando um navegador web) podem ser configurados se houver necessidade. Aplicações gráficas podem ser executadas pelo SSH com _X forwarding_.
 
 
 # Criação de conta
