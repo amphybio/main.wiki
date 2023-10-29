@@ -1,4 +1,4 @@
-_Read this article in English [[Server access]]_
+_Read this article in English: [[Server access]]_
 
 ---
 
