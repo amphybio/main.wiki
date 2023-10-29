@@ -2,12 +2,14 @@ _Read this article in English: [[Server access]]_
 
 ---
 
-O Laboratório AMPhyBio possui dois servidores dedicados, chamados de _[eve](https://flybase.org/reports/FBgn0000606.html)_ e _[antp](https://flybase.org/reports/FBgn0260642.html)_, que estão localizados fisicamente na EACH-USP e são acessíveis via Internet por seu **endereço IP público** compartilhado: **`143.107.58.80`**. Eles podem ser utilizados para trabalho remoto ou para executar trabalhos computacionalmente intensivas. O principal método de acesso é por uma conexão de terminal via **Secure Shell (SSH)**, mas outras formas (ex.: RStudio Server ou JupyterLab usando um navegador web) podem ser configurados se houver necessidade. Aplicações gráficas podem ser executadas pelo SSH com _X forwarding_.
+O Laboratório AMPhyBio possui dois servidores dedicados, chamados de _[eve](https://flybase.org/reports/FBgn0000606.html)_ e _[antp](https://flybase.org/reports/FBgn0260642.html)_, que estão localizados fisicamente na EACH-USP e são acessíveis via Internet por seu **endereço IP público** compartilhado: **`143.107.58.80`**. Eles podem ser utilizados para trabalho remoto ou para executar tarefas computacionalmente intensivas.
+
+O principal método de acesso é por uma conexão de terminal com **Secure Shell (SSH)**. Aplicações gráficas podem ser executadas com o SSH usando _X forwarding_. Outras formas de acesso aos recursos dos servidores (exemplo: interface web do RStudio Server ou JupyterLab) podem ser configuradas no futuro de acordo com a necessidade.
 
 
 # Criação de conta
 1. Peça para algum membro do "time" [sysadmin](https://github.com/orgs/amphybio/teams/sysadmin/members) criar uma conta de usuário para você;
-1. Se sua conta for criada com uma senha aleatória, faça login pela primeira vez e altere sua senha com o comando:
+1. Se sua conta for criada com uma senha aleatória, altere sua senha quando fizer login pela primeira vez (_em ambos os servidores_) usando o seguinte comando:
 ```
 $ passwd
 ```
@@ -29,7 +31,7 @@ Para conectar-se a qualquer um dos dois servidores, você precisará criar e reg
 
 
 ## Registrando sua primeira chave pública nos servidores
-Envie o arquivo contendo sua _chave pública_ (localização padrão: `/home/username/.ssh/id_rsa.pub`) por e-mail para um sysadmin solicitando seu registro. Após a primeira chave ser configurada, você poderá registrar chaves extras por conta própria. 
+Envie o arquivo contendo sua chave _pública_ (localização padrão: `/home/username/.ssh/id_rsa.pub`) ou copie seu conteúdo por e-mail para um sysadmin solicitando seu registro. Após a primeira chave ser configurada, você poderá registrar chaves extras por conta própria. 
 
 ## Acessando os servidores
 O servidor _eve_ é acessado pelo endereço IP `143.107.58.80` usando a porta padrão do SSH (porta `22`). O servidor _antp_ é acessado pelo o mesmo endereço, mas usando uma porta alternativa: **`2222`**.
