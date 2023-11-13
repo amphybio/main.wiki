@@ -9,7 +9,7 @@ _Read this article in English: [[Server access]]_
   - [Gerando seu par de chaves](#gerando-seu-par-de-chaves)
   - [Registrando sua primeira chave pública nos servidores](#registrandos-sua-primeira-chave-pública-nos-servidores)
   - [Acessando os servidores](#acessando-os-servidores)
-- [Recursos](#recursos)
+- [Ver também](#ver-também)
 
 ---
 
@@ -60,6 +60,6 @@ $ ssh username@143.107.58.80
 $ ssh -p 2222 username@143.107.58.80
 ```
 
-# Recursos
+# Ver também
 
-Para aprender mais sobre o comando `ssh`, este tutorial será útil: https://www.ssh.com/academy/ssh/command.
+- [[Shell Segura (SSH)]]
