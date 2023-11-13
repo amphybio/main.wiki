@@ -2,17 +2,20 @@ _Read this article in English: [[Secure Shell (SSH)]]_
 
 ---
 
-**Conteúdo**
+<details>
+  <summary><b>Conteúdo</b></summary>
 
-- [Instalação de cliente SSH](#instalação-de-cliente-SSH)
-  - [Debian ou Ubuntu Linux](#debian-ou-ubuntu-linux)
-  - [Windows](#windows)
-- [Configuração permanente](#configuração-permanente)
-- [Programas com interface gráfica (_X forwarding_)](#programas-com-interface-gráfica-x-forwarding)
-- [Transferência de arquivos (SCP)](#transferência-de-arquivos-scp)
-- [Recursos](#recursos)
+  - [Instalação de cliente SSH](#instalação-de-cliente-SSH)
+    - [Debian ou Ubuntu Linux](#debian-ou-ubuntu-linux)
+    - [Windows](#windows)
+  - [Configuração permanente](#configuração-permanente)
+  - [Autenticação com chave criptográfica (RSA)](#autenticação-com-chave-criptográfica-rsa)
+  - [Programas com interface gráfica (_X forwarding_)](#programas-com-interface-gráfica-x-forwarding)
+  - [Transferência de arquivos (SCP)](#transferência-de-arquivos-scp)
+  - [Recursos](#recursos)
 
----
+  ---
+</details>
 
 # Instalação de cliente SSH
 
@@ -37,7 +40,7 @@ Há diversas opções de cliente SSH para Windows 10/11. Algumas delas são:
  
 # Configuração permanente
 
-Para [acessar os servidores](/amphybio/main/wiki/Acesso-aos-servidores) do Laboratório AMPhyBio, as informações requeridas para conexão podem ser inseridas manualmente a cada conexão ou armazenadas em uma configuração permanente do cliente SSH.
+Para [acessar os servidores](/amphybio/main/wiki/Acesso-aos-servidores) do Laboratório AMPhyBio, as informações requeridas para conexão podem ser inseridas manualmente a cada sessão ou armazenadas em uma configuração permanente do cliente SSH.
 
 Por exemplo, para se conectar ao servidor _antp_ usando o cliente OpenSSH (em qualquer sistema operacional), usa-se um comando no formato:
 
@@ -45,7 +48,7 @@ Por exemplo, para se conectar ao servidor _antp_ usando o cliente OpenSSH (em qu
 
 em que `<username>` deve ser substituído pelo seu nome de usuário **no _antp_** e `2222` é o número da porta TCP para acesso a esse servidor, que precisa ser especificada pois é diferente da porta padrão usada para o servidor _eve_ (22).
 
-Essas informações podem ser armazenadas em um arquivo de configuração para simplificar o comando de conexão ao _antp_. A seguir, está um exemplo de arquivo de configuração do cliente OpenSSH para uma conta de usuário chamada `fulano`, que tem formato de texto simples e, por padrão, fica localizado em `$HOME/.ssh/config`:
+Essas informações podem ser armazenadas em um arquivo de configuração para simplificar o comando de conexão ao _antp_. A seguir, está um exemplo de arquivo de configuração do cliente OpenSSH que tem formato de texto simples e, por padrão, fica localizado em `$HOME/.ssh/config`. Esta configuração seria para a conta de um usuário hipotético chamado "`fulano`":
 
 ```
 Host antp
@@ -60,11 +63,15 @@ Com este arquivo salvo com o nome e no lugar corretos, o comando para conexão c
 
 Um exemplo mais completo de arquivo de configuração para acessar os servidores do Laboratório AMPhyBio pode ser obtido [aqui]().
 
-**Nota para usuários Windows:** configurações permanentes semelhantes podem ser criadas para clientes SSH com interface gráfica do Windows como o PuTTY e o MobaXterm.
+**Nota para usuários Windows:** configurações semelhantes podem ser definidas para clientes SSH com interface gráfica do Windows como o PuTTY e o MobaXterm.
+
+# Autenticação com chave criptográfica (RSA)
+
+
 
 # Programas com interface gráfica (_X forwarding_)
 
-Graças ao protocolo X Window System (também conhecido como X11), é possível executar programas com interface gráfica nos servidores e exibir a sua(s) janela(s) no computador cliente através de uma conexão SSH. Por exemplo, para executar a interface gráfica do programa Maple no servidor _eve_, o comando abaixo seria sufiente:
+Graças ao protocolo X Window System (também conhecido como X11), é possível executar programas com interface gráfica nos servidores e exibir a sua(s) janela(s) no computador cliente através de uma conexão SSH. Por exemplo, para executar a interface gráfica do programa Maple no servidor _eve_, o comando abaixo seria suficiente:
 
     $ ssh -CY <username>@143.107.58.80 xmaple
 
@@ -77,3 +84,4 @@ Se desejar apenas verificar o _X forwarding_ em uma conexão SSH, há um program
 # Recursos
 
 Tutorial básico para o cliente SSH de linha de comando: [[https://www.ssh.com/ssh/command]]
+Para aprender mais sobre o comando `ssh`, este tutorial será útil: https://www.ssh.com/academy/ssh/command.
