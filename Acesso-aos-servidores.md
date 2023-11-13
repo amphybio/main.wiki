@@ -32,15 +32,17 @@ As versões mais recentes dos principais sistemas operacionais vêm com um _clie
 Para conectar-se a qualquer um dos dois servidores, você precisará criar e registrar **suas credenciais criptográficas**. O _servidor SSH_ do _eve_ e do _antp_ está configurado para autenticar usuários usando pares de chaves criptográficas público-privadas.
 
 ## Gerando seu par de chaves
+Para gerar um par de chaves público-privada do tipo RSA de 4096 bits, siga este passo-a-passo:
 1. Abra um terminal ou prompt de comando (Windows);
-1. Execute o comando abaixo para gerar as chaves RSA:
+1. Execute o comando abaixo:
     ```
-    $ ssh-keygen
+    $ ssh-keygen -b 4096
     ```
-1. Será solicitado um nome para os arquivos contendo as chaves criadas e a pasta onde eles serão armazenados —selecione a opção padrão pressionando `Enter`. O arquivo da chave privada não tem extensão no nome, já o da chave pública receberá a extensão `.pub` ;
+1. Será solicitado um nome¹ para os arquivos contendo as chaves criadas e a pasta onde eles serão armazenados —selecione a opção padrão pressionando `Enter`;
 1. A seguir, escolha uma **senha forte** para proteger a sua chave privada;
 1. Se tudo estiver correto, será exibido um _fingerprint_ da chave pública gerada.
 
+> ¹ O arquivo da chave privada não tem extensão no nome, já o da chave pública receberá a extensão `.pub`.
 
 ## Registrando sua primeira chave pública nos servidores
 Envie o arquivo contendo sua chave _pública_ (localização padrão: `/home/username/.ssh/id_rsa.pub`) ou copie seu conteúdo por e-mail para um sysadmin solicitando seu registro. Após a primeira chave ser configurada, você poderá registrar chaves extras por conta própria. 
