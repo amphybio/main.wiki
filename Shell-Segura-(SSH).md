@@ -6,8 +6,7 @@ _Read this article in English: [[Secure Shell (SSH)]]_
 
 - [Instalação de cliente SSH](#instalação-de-cliente-SSH)
   - [Debian ou Ubuntu Linux](#debian-ou-ubuntu-linux)
-  - [Windows 10/11](#windows-1011)
-    - [MobaXterm](#mobaxterm)
+  - [Windows](#windows)
 - [Configuração permanente](#configuração-permanente)
 - [Programas com interface gráfica (_X forwarding_)](#programas-com-interface-gráfica-x-forwarding)
 - [Transferência de arquivos (SCP)](#transferência-de-arquivos-scp)
@@ -17,15 +16,49 @@ _Read this article in English: [[Secure Shell (SSH)]]_
 
 # Instalação de cliente SSH
 
+Sistemas operacionais **Unix**, como GNU/Linux e macOS, costumam ter um cliente SSH instalado por padrão. No **Windows**, desde a versão 10, um cliente SSH de linha de comando também vem pré-instalado, precisando apenas ser ativado.
+
+Para verificar se o cliente SSH está instalado no seu sistema Unix, execute o comando abaixo em um terminal. Se ele estiver instalado corretamente, a versão do programa será exibida.
+
+    $ ssh -V
+
 ## Debian ou Ubuntu Linux
 
-## Windows 10/11
+Caso o cliente SSH não esteja presente em uma distribuição Linux baseada em Debian ou Ubuntu, basta instalar o pacote `openssh-client` com o comando:
 
-### MobaXterm
+    $ sudo apt install openssh-client
 
+## Windows
+
+Há diversas opções de cliente SSH para Windows 10/11. Algumas delas são:
+- [OpenSSH](https://learn.microsoft.com/pt-br/windows-server/administration/openssh/openssh_install_firstuse) ― cliente de _linha de comando_ pré-instalado (é necessário ativá-lo)
+- [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) ― cliente de interface gráfica clássico
+- [MobaXterm](https://mobaxterm.mobatek.net/) ― cliente de interface gráfica com servidor X embutido (necessário para _X forwarding_)
+ 
 # Configuração permanente
 
-Para acessar os servidores do Laboratório AMPhyBio
+Para [acessar os servidores](/amphybio/main/wiki/Acesso-aos-servidores) do Laboratório AMPhyBio, as informações requeridas para conexão podem ser inseridas manualmente a cada conexão ou armazenadas em uma configuração permanente do cliente SSH.
+
+Por exemplo, para se conectar ao servidor _antp_ usando o cliente OpenSSH (em qualquer sistema operacional) usa-se um comando no formato:
+
+    $ ssh -p 2222 <username>@143.107.158.80
+
+em que `<username>` deve ser substituído pelo seu nome de usuário **no _antp_** e `2222` é o número da porta TCP para acesso a esse servidor, que precisa ser especificada pois é diferente da porta padrão usada para o servidor _eve_ (22).
+
+Essas informações podem ser armazenadas em um arquivo de configuração para simplificar o comando de conexão ao _antp_. A seguir está um exemplo de arquivo de configuração do cliente OpenSSH para uma conta de usuário chamada `fulano`, que tem formato de texto simples e, por padrão, fica localizado em `$HOME/.ssh/config`:
+
+```
+Host antp
+    HostName 143.107.58.80
+    Port 2222
+    User fulano
+```
+
+Com este arquivo salvo com o nome e no lugar corretos, o comando para conexão com o servidor _antp_ passa a ser apenas:
+
+    $ ssh antp
+
+Configurações permanentes semelhantes podem ser criadas para clientes SSH com interface gráfica do Windows como o PuTTY e o MobaXterm.
 
 # Programas com interface gráfica (_X forwarding_)
 
