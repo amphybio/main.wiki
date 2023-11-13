@@ -2,11 +2,13 @@ _Leia este artigo em português: [[Acesso aos servidores]]_
 
 --- 
 
-The AMPhyBio Laboratoy has two dedicated servers, named _[eve](https://flybase.org/reports/FBgn0000606.html)_ and _[antp](https://flybase.org/reports/FBgn0260642.html)_, which are physically located at EACH-USP and accessible through the Internet via their shared **fixed IP address: `143.107.58.80`**. They may be used for remote work and to execute computationally intensive jobs. **The main access method is via a Secure Shell (SSH)** terminal connection, but others (ex.: RStudio Server or JupyterLab using a web browser) may be set up if necessary. GUI applications can be run with X forwarding over SSH.
+The AMPhyBio Laboratoy has two dedicated servers, called _[eve](https://flybase.org/reports/FBgn0000606.html)_ and _[antp](https://flybase.org/reports/FBgn0260642.html)_, which are physically located at EACH-USP and are accessible via the Internet through their shared **public IP address: `143.107.58.80`**. They may be used for remote work or to carry out computationally intensive tasks.
+
+The main access method is via a terminal connection with a **Secure Shell (SSH)**. Graphical applications can be run over SSH using _X forwarding_. Other ways of accessing server resources (example: RStudio Server or JupyterLab web interfaces) may be set up in the future according to need.
 
 # Account creation
-1. Ask any [sysadmin](https://github.com/orgs/amphybio/teams/sysadmin/members) team member to create an account for you;
-1. If the account is created with a random password, log in for the first time and change the password with the command:
+1. Ask any [sysadmin](https://github.com/orgs/amphybio/teams/sysadmin/members) team member to create a user account for you;
+1. If the account is created with a random password, log in for the first time (on both servers) and change your password with the command:
 ```
 $ passwd
 ```
@@ -27,7 +29,7 @@ For connecting to any of the servers, you'll need to create and register **your 
 1. If everything went right, a _fingerprint_ of the generated public key will be displayed.
 
 ## Registering your first public key in the servers
-Send the file holding your _public key_ (default location: `/home/username/.ssh/id_rsa.pub`) by e-mail to a sysadmin asking it to be registered. After the first key is configured, you'll be able to register extra keys by yourself.
+Send the file holding your _public_ key (default location: `/home/username/.ssh/id_rsa.pub`) or copy its contents in an e-mail to a sysadmin asking for it to be registered. After the first key is configured, you'll be able to register extra keys by yourself.
 
 ## Accessing the servers
 The _eve_ server is accessed by the IP address `143.107.58.80` using the standard SSH port (the TCP port of number `22`). The _antp_ server is accessed by the same address, but using an alternative port: **`2222`**.
