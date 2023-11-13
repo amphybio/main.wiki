@@ -38,7 +38,7 @@ Para gerar um par de chaves público-privada do tipo RSA de 4096 bits, siga este
     ```
     $ ssh-keygen -b 4096
     ```
-1. Será solicitado um nome¹ para os arquivos contendo as chaves criadas e a pasta onde eles serão armazenados —selecione a opção padrão pressionando `Enter`;
+1. Serão solicitados um nome¹ para os arquivos contendo as chaves criadas e a pasta onde eles serão armazenados —selecione a opção padrão pressionando `Enter`;
 1. A seguir, escolha uma **senha forte** para proteger a sua chave privada;
 1. Se tudo estiver correto, será exibido um _fingerprint_ da chave pública gerada.
 
