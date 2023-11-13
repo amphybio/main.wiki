@@ -20,7 +20,7 @@
 
 [R](/amphybio/main/wiki/R)
 
-[SSH](/amphybio/main/wiki/SSH)
+[Shell Segura (SSH)](/amphybio/main/wiki/Shell-Segura-(SSH))
 
 ## References
 [Inference](/amphybio/main/wiki/Inference)
