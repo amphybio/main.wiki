@@ -39,13 +39,13 @@ Há diversas opções de cliente SSH para Windows 10/11. Algumas delas são:
 
 Para [acessar os servidores](/amphybio/main/wiki/Acesso-aos-servidores) do Laboratório AMPhyBio, as informações requeridas para conexão podem ser inseridas manualmente a cada conexão ou armazenadas em uma configuração permanente do cliente SSH.
 
-Por exemplo, para se conectar ao servidor _antp_ usando o cliente OpenSSH (em qualquer sistema operacional) usa-se um comando no formato:
+Por exemplo, para se conectar ao servidor _antp_ usando o cliente OpenSSH (em qualquer sistema operacional), usa-se um comando no formato:
 
     $ ssh -p 2222 <username>@143.107.158.80
 
 em que `<username>` deve ser substituído pelo seu nome de usuário **no _antp_** e `2222` é o número da porta TCP para acesso a esse servidor, que precisa ser especificada pois é diferente da porta padrão usada para o servidor _eve_ (22).
 
-Essas informações podem ser armazenadas em um arquivo de configuração para simplificar o comando de conexão ao _antp_. A seguir está um exemplo de arquivo de configuração do cliente OpenSSH para uma conta de usuário chamada `fulano`, que tem formato de texto simples e, por padrão, fica localizado em `$HOME/.ssh/config`:
+Essas informações podem ser armazenadas em um arquivo de configuração para simplificar o comando de conexão ao _antp_. A seguir, está um exemplo de arquivo de configuração do cliente OpenSSH para uma conta de usuário chamada `fulano`, que tem formato de texto simples e, por padrão, fica localizado em `$HOME/.ssh/config`:
 
 ```
 Host antp
@@ -58,12 +58,22 @@ Com este arquivo salvo com o nome e no lugar corretos, o comando para conexão c
 
     $ ssh antp
 
-Configurações permanentes semelhantes podem ser criadas para clientes SSH com interface gráfica do Windows como o PuTTY e o MobaXterm.
+Um exemplo mais completo de arquivo de configuração para acessar os servidores do Laboratório AMPhyBio pode ser obtido [aqui]().
+
+**Nota para usuários Windows:** configurações permanentes semelhantes podem ser criadas para clientes SSH com interface gráfica do Windows como o PuTTY e o MobaXterm.
 
 # Programas com interface gráfica (_X forwarding_)
+
+Graças ao protocolo X Window System (também conhecido como X11), é possível executar programas com interface gráfica nos servidores e exibir a sua(s) janela(s) no computador cliente através de uma conexão SSH. Por exemplo, para executar a interface gráfica do programa Maple no servidor _eve_, o comando abaixo seria sufiente:
+
+    $ ssh -CY <username>@143.107.58.80 xmaple
+
+As opções `-C` e `-Y` do comando `ssh` ativam, respectivamente, a compressão de dados e a função _X forwarding_ "confiável" para esta conexão.
+
+Se desejar apenas verificar o _X forwarding_ em uma conexão SSH, há um programa de demonstração iniciado pelo comando `xeyes` que serve para testar se a exibição de janela e a captura do mouse estão funcionando.
 
 # Transferência de arquivos (SCP)
 
 # Recursos
 
-Basic tutorial: [[https://www.ssh.com/ssh/command]]
+Tutorial básico para o cliente SSH de linha de comando: [[https://www.ssh.com/ssh/command]]
