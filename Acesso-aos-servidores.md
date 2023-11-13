@@ -1,15 +1,16 @@
 _Read this article in English: [[Server access]]_
 
----
+<details>
+  <summary><b>Conteúdo</b></summary>
 
-**Conteúdo**
+  - [Criação de Conta](#criação-de-conta)
+  - [Acesso com SSH](#acesso-com-ssh)
+    - [Gerando seu par de chaves](#gerando-seu-par-de-chaves)
+    - [Registrando sua primeira chave pública nos servidores](#registrandos-sua-primeira-chave-pública-nos-servidores)
+    - [Acessando os servidores](#acessando-os-servidores)
+  - [Ver também](#ver-também)
 
-- [Criação de Conta](#criação-de-conta)
-- [Acesso com SSH](#acesso-com-ssh)
-  - [Gerando seu par de chaves](#gerando-seu-par-de-chaves)
-  - [Registrando sua primeira chave pública nos servidores](#registrandos-sua-primeira-chave-pública-nos-servidores)
-  - [Acessando os servidores](#acessando-os-servidores)
-- [Ver também](#ver-também)
+</details>
 
 ---
 
