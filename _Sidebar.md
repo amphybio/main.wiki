@@ -20,5 +20,7 @@
 
 [R](/amphybio/main/wiki/R)
 
+[SSH](/amphybio/main/wiki/SSH)
+
 ## References
 [Inference](/amphybio/main/wiki/Inference)
