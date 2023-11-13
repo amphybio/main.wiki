@@ -2,12 +2,23 @@ _Read this article in English: [[Server access]]_
 
 ---
 
+**Conteúdo**
+
+- [Criação de Conta](#criação-de-conta)
+- [Acesso com SSH](#acesso-com-ssh)
+  - [Gerando seu par de chaves](#gerando-seu-par-de-chaves)
+  - [Registrando sua primeira chave pública nos servidores](#registrandos-sua-primeira-chave-pública-nos-servidores)
+  - [Acessando os servidores](#acessando-os-servidores)
+- [Recursos](#recursos)
+
+---
+
 O Laboratório AMPhyBio possui dois servidores dedicados, chamados de _[eve](https://flybase.org/reports/FBgn0000606.html)_ e _[antp](https://flybase.org/reports/FBgn0260642.html)_, que estão localizados fisicamente na EACH-USP e são acessíveis via Internet por seu **endereço IP público** compartilhado: **`143.107.58.80`**. Eles podem ser utilizados para trabalho remoto ou para executar tarefas computacionalmente intensivas.
 
 O principal método de acesso é por uma conexão de terminal com **Secure Shell (SSH)**. Aplicações gráficas podem ser executadas com o SSH usando _X forwarding_. Outras formas de acesso aos recursos dos servidores (exemplo: interface web do RStudio Server ou JupyterLab) podem ser configuradas no futuro de acordo com a necessidade.
 
-
 # Criação de conta
+
 1. Peça para algum membro do "time" [sysadmin](https://github.com/orgs/amphybio/teams/sysadmin/members) criar uma conta de usuário para você;
 1. Se sua conta for criada com uma senha aleatória, altere sua senha quando fizer login pela primeira vez (_em ambos os servidores_) usando o seguinte comando:
 ```
@@ -15,6 +26,7 @@ $ passwd
 ```
 
 # Acesso com SSH
+
 As versões mais recentes dos principais sistemas operacionais vêm com um _cliente OpenSSH_ pré-instalado por padrão —incluindo o Windows, no qual ele só precisa [ser ativado](https://winaero.com/blog/enable-openssh-client-windows-10/).
 
 Para conectar-se a qualquer um dos dois servidores, você precisará criar e registrar **suas credenciais criptográficas**. O _servidor SSH_ do _eve_ e do _antp_ está configurado para autenticar usuários usando pares de chaves criptográficas público-privadas.
@@ -46,6 +58,6 @@ $ ssh username@143.107.58.80
 $ ssh -p 2222 username@143.107.58.80
 ```
 
----
+# Recursos
 
 Para aprender mais sobre o comando `ssh`, este tutorial será útil: https://www.ssh.com/academy/ssh/command.
