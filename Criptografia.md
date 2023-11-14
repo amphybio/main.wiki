@@ -44,7 +44,7 @@ Criar um par de chaves público-privada RSA para o GPG e exportar a chave públi
 
     $ gpg --list-secret-keys
 
-    $ gpg --export --armor --output leogama-public-key.asc 'Leonardo Gama'
+    $ gpg --export --armor --output public-key.asc user@domain
 
 ---
 
