@@ -20,6 +20,8 @@ Exemplo com hash SHA-256:
 
 ---
 
+## Assinaturas criptográficas
+
 Obter chave pública dos desenvolvedores do Python e verificar a **integridade** e **autenticidade** do arquivo:
 
     $ gpg --receive-keys A821E680E5FA6305
@@ -29,6 +31,8 @@ Obter chave pública dos desenvolvedores do Python e verificar a **integridade**
     $ gpg --verify Python-3.12.0.tar.xz.asc Python-3.12.0.tar.xz
 
 ---
+
+## Criptografia de arquivos
 
 Criptografar e descriptografar arquivo com **criptografia simétrica** usando o algoritmo AES-256:
 
