@@ -18,8 +18,6 @@ Exemplo com hash SHA-256:
 
     $ sha256sum Python-3.12.0.tar.xz
 
----
-
 ## Assinaturas criptográficas
 
 Obter chave pública dos desenvolvedores do Python e verificar a **integridade** e **autenticidade** do arquivo:
@@ -29,8 +27,6 @@ Obter chave pública dos desenvolvedores do Python e verificar a **integridade**
     $ gpg --list-keys
 
     $ gpg --verify Python-3.12.0.tar.xz.asc Python-3.12.0.tar.xz
-
----
 
 ## Criptografia de arquivos
 
