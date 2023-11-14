@@ -1,9 +1,7 @@
 _Read this article in English: [[Secure Shell (SSH)]]_
 
----
-
 <details>
-  <summary><b>Conteúdo</b></summary>
+  <summary><b><u>Conteúdo</u></b></summary>
 
   - [Instalação de cliente SSH](#instalação-de-cliente-SSH)
     - [Debian ou Ubuntu Linux](#debian-ou-ubuntu-linux)
@@ -14,8 +12,9 @@ _Read this article in English: [[Secure Shell (SSH)]]_
   - [Transferência de arquivos (SCP)](#transferência-de-arquivos-scp)
   - [Recursos](#recursos)
 
-  ---
 </details>
+
+---
 
 # Instalação de cliente SSH
 
