@@ -60,13 +60,13 @@ Com este arquivo salvo com o nome e no lugar corretos, o comando para conexão c
 
     $ ssh antp
 
-Um exemplo mais completo de arquivo de configuração para acessar os servidores do Laboratório AMPhyBio pode ser obtido [aqui]().
+Um exemplo mais completo de arquivo de configuração para acessar os servidores do Laboratório AMPhyBio pode ser obtido [aqui](https://github.com/amphybio/main/blob/master/example/ssh_config).
 
 **Nota para usuários Windows:** configurações semelhantes podem ser definidas para clientes SSH com interface gráfica do Windows como o PuTTY e o MobaXterm.
 
 # Autenticação com chave criptográfica (RSA)
 
-
+Ver: https://github.com/amphybio/main/wiki/Acesso-aos-servidores#gerando-seu-par-de-chaves
 
 # Programas com interface gráfica (_X forwarding_)
 
@@ -79,6 +79,8 @@ As opções `-C` e `-Y` do comando `ssh` ativam, respectivamente, a compressão 
 Se desejar apenas verificar o _X forwarding_ em uma conexão SSH, há um programa de demonstração iniciado pelo comando `xeyes` que serve para testar se a exibição de janela e a captura do mouse estão funcionando.
 
 # Transferência de arquivos (SCP)
+
+_TODO_
 
 # Recursos
 
