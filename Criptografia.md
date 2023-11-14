@@ -20,7 +20,7 @@ Exemplo com hash SHA-256:
 
 ---
 
-Obter chave pública dos desenvolvedores do Python e verificar a **integridade** do arquivo:
+Obter chave pública dos desenvolvedores do Python e verificar a **integridade** e **autenticidade** do arquivo:
 
     $ gpg --receive-keys A821E680E5FA6305
 
@@ -50,4 +50,12 @@ Criar um par de chaves público-privada RSA para o GPG e exportar a chave públi
 
 Adicionar chave pública e criptografar arquivo com **criptografia assimétrica** usando chave RSA:
 
-    $ gpg 
+    $ gpg --import /home/leogama/public-key.asc
+
+    $ gpg --recipient leonardo.gama@usp.br --encrypt teste.txt
+
+---
+
+Descriptografar um arquivo criptografado para você usando sua chave privada (RSA):
+
+    $ gpg --decrypt teste.txt.gpg --output teste.txt
