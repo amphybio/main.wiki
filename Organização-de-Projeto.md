@@ -59,14 +59,15 @@ Os tópicos abordados a seguir são gerais no sentido de que podem ser aplicados
 
 ## Tutorial: configuração de um projeto simples
 
-Dropbox
-git: .git e .gitiginore
-packages: R e Python
-código fonte (src/code): módulos, bibliotecas, scripts, notebooks, etc.
-virtualenv
-snakemake
-LICENSE e README, requirements.txt, equivalente do R, setup
-
+- Dropbox
+- git: .git e .gitiginore
+- LICENSE e README
+- requirements.txt, equivalente do R
+- setup
+- packages: R e Python
+- código fonte (src/code): módulos, bibliotecas, scripts, notebooks, etc.
+- virtualenv
+- snakemake
 
 ### 1. Todos os arquivos
 
