@@ -60,7 +60,7 @@ Os tópicos abordados a seguir são gerais no sentido de que podem ser aplicados
 ## Tutorial: configuração de um projeto simples
 
 - Dropbox
-- git: .git e .gitiginore
+- git: GitHub, .git e .gitiginore
 - LICENSE e README
 - requirements.txt, equivalente do R
 - setup
