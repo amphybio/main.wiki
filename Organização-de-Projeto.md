@@ -1,4 +1,4 @@
-# Organização de Projeto em Computação
+# Organização de Projetos em Computação
 
 Este artigo-tutorial tem como objetivo descrever os conceitos e a implementação básica de um _projeto de computação científica_ como os utilizados na execução de projetos de pesquisa.
 
