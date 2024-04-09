@@ -3,7 +3,7 @@ _Read this article in English: [[Server access]]_
 <details>
   <summary><b>Conteúdo</b></summary>
 
-  - [Criação de Conta](#criação-de-conta)
+  - [Criação de conta](#criação-de-conta)
   - [Acesso com SSH](#acesso-com-ssh)
     - [Gerando seu par de chaves](#gerando-seu-par-de-chaves)
     - [Registrando sua primeira chave pública nos servidores](#registrandos-sua-primeira-chave-pública-nos-servidores)
@@ -33,6 +33,7 @@ As versões mais recentes dos principais sistemas operacionais vêm com um _clie
 Para conectar-se a qualquer um dos dois servidores, você precisará criar e registrar **suas credenciais criptográficas**. O _servidor SSH_ do _eve_ e do _antp_ está configurado para autenticar usuários usando pares de chaves criptográficas público-privadas.
 
 ## Gerando seu par de chaves
+
 Para gerar um par de chaves público-privada do tipo RSA de 4096 bits, siga este passo-a-passo:
 1. Abra um terminal ou prompt de comando (Windows);
 1. Execute o comando abaixo:
@@ -46,9 +47,11 @@ Para gerar um par de chaves público-privada do tipo RSA de 4096 bits, siga este
 > ¹ O arquivo da chave privada não tem extensão no nome, já o da chave pública receberá a extensão `.pub`.
 
 ## Registrando sua primeira chave pública nos servidores
+
 Envie o arquivo contendo sua chave _pública_ (localização padrão: `/home/username/.ssh/id_rsa.pub`) ou copie seu conteúdo por e-mail para um sysadmin solicitando seu registro. Após a primeira chave ser configurada, você poderá registrar chaves extras por conta própria. 
 
 ## Acessando os servidores
+
 O servidor _eve_ é acessado pelo endereço IP público `143.107.58.80` usando a porta padrão do SSH (porta `22`). O servidor _antp_ é acessado indiretamente passando pelo servidor _eve_ como "proxy" e usando o endereço IP local `172.16.10.7`.
 
 ### Comandos completos
@@ -57,6 +60,8 @@ O servidor _eve_ é acessado pelo endereço IP público `143.107.58.80` usando a
 ```
 $ ssh username@143.107.58.80
 ```
+
+Será solicitado que insira a senha da sua chave privada. Se a conexão for estabelecida, você verá um _banner_ de texto com informações do servidor. Parabéns, você está online!
 
 **Para conectar-se ao _antp_**, use o recurso `ProxyJump` (opção `-J`) através do _eve_:
 ```
