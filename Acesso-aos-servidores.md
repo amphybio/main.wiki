@@ -49,17 +49,23 @@ Para gerar um par de chaves público-privada do tipo RSA de 4096 bits, siga este
 Envie o arquivo contendo sua chave _pública_ (localização padrão: `/home/username/.ssh/id_rsa.pub`) ou copie seu conteúdo por e-mail para um sysadmin solicitando seu registro. Após a primeira chave ser configurada, você poderá registrar chaves extras por conta própria. 
 
 ## Acessando os servidores
-O servidor _eve_ é acessado pelo endereço IP `143.107.58.80` usando a porta padrão do SSH (porta `22`). O servidor _antp_ é acessado pelo o mesmo endereço, mas usando uma porta alternativa: **`2222`**.
+O servidor _eve_ é acessado pelo endereço IP público `143.107.58.80` usando a porta padrão do SSH (porta `22`). O servidor _antp_ é acessado indiretamente passando pelo servidor _eve_ como "proxy" e usando o endereço IP local `172.16.10.7`.
+
+### Comandos completos
 
 **Para conectar-se ao _eve_**, abra uma janela de terminal e use o comando `ssh` com o _seu nome de usuário no servidor_ e o endereço IP conforme o exemplo:
 ```
 $ ssh username@143.107.58.80
 ```
 
-**Para conectar-se ao _antp_**, é necessário passar o número da porta `2222` como opção para o comando `ssh`:
+**Para conectar-se ao _antp_**, use o recurso `ProxyJump` (opção `-J`) através do _eve_:
 ```
-$ ssh -p 2222 username@143.107.58.80
+$ ssh -J username@143.107.58.80 username@172.16.10.7
 ```
+
+### Comandos simplificados com arquivo de configuração SSH
+
+Se o SSH estiver configurado corretamente pelo arquivo `~/.ssh/config` (veja o [exemplo de configuração](/amphybio/main/example/ssh_config)), os comandos para se conectar aos servidores passam a ser simplesmente "`ssh eve`" e "`ssh antp`". 
 
 # Ver também
 
