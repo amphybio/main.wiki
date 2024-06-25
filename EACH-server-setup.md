@@ -8,7 +8,21 @@
 [Lista de softwares](#lista-de-softwares-instalados)
 ***
 
-# [TODO] Especificações de hardware
+# Especificações de hardware
+
+## Eve
+| Componente       | Interface | Instalado | Modelo |
+|------------------|-----------|-----------|--------|
+| Servidor         | - | - | Customizado |
+| Placa-mãe        | 64 bit | - | Supermicro X11DPi-N(T) |
+| CPU              | 64 bit | 2.20GHz | Intel Xeon Silver 4114 |
+| GPU              | | | |
+| RAM              | 16x16 GiB, ECC, | 1x16 GiB DDR4 2666 MHz (Samsung) | Samsung |
+| NVMe             | PCI. 3.0 | nenhum | - |
+| SATA             | SATA | HDD | |
+
+## Antp
+
 
 # Sistema operacional
 Ubuntu Server 18.04 LTS (long-term support) com suporte [até abril de 2023](https://wiki.ubuntu.com/BionicBeaver/ReleaseNotes).
