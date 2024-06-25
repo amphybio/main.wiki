@@ -11,15 +11,15 @@
 # Especificações de hardware
 
 ## Eve
-| Componente       | Interface | Instalado | Modelo |
+| Componente       | Interface/Capacidade | Instalado | Modelo |
 |------------------|-----------|-----------|--------|
 | Servidor         | - | - | Customizado |
-| Placa-mãe        | 64 bit | - | Supermicro X11DPi-N(T) |
-| CPU              | 64 bit | 2.20GHz | Intel Xeon Silver 4114 |
-| GPU              | | | |
-| RAM              | 16x16 GiB, ECC, | 1x16 GiB DDR4 2666 MHz (Samsung) | Samsung |
-| NVMe             | PCI. 3.0 | nenhum | - |
-| SATA             | SATA | HDD | |
+| Placa-mãe        | - | - | Supermicro X11DPi-N(T) ([specs](https://www.supermicro.com/en/products/motherboard/x11dpi-n), [manual](https://www.supermicro.com/manuals/motherboard/C620/MNL-1773.pdf)) |
+| CPU              | 2 x 2nd Gen Intel Xeon Scalable, 28 cores | 10 cores (20 threads), 2.2 GHz | Intel Xeon Silver 4114 |
+| GPU              | 4 PCIe 3.0 x16 + 2 PCIe 3.0 x8 | nenhum | - |
+| RAM              | 16 x 64 GiB (RDIMM) ou 128 GiB (LRDIMM), DDR4 2933 MHz, ECC | 1 x 16 GiB DDR4 2666 MHz | Samsung M393A2K40BB2-CTD |  
+| NVMe             | PCI. 3.0 x4, M.2 22110/2280/2260 | nenhum | - |
+| SATA             | 14 x SATA3 | 1 x HDD 3TB | Seagate SkyHawk ST3000VX010-2E31 |
 
 ## Antp
 
