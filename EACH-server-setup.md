@@ -12,17 +12,27 @@
 
 ## Eve
 | Componente       | Interface/Capacidade | Instalado | Modelo |
-|------------------|-----------|-----------|--------|
+|------------------|----------------------|-----------|--------|
 | Servidor         | - | - | Customizado |
 | Placa-mãe        | - | - | Supermicro X11DPi-N(T) ([specs](https://www.supermicro.com/en/products/motherboard/x11dpi-n), [manual](https://www.supermicro.com/manuals/motherboard/C620/MNL-1773.pdf)) |
-| CPU              | 2 x 2nd Gen Intel Xeon Scalable, 28 cores | 10 cores (20 threads), 2.2 GHz | Intel Xeon Silver 4114 |
+| CPU              | 2 x 2nd Gen Intel Xeon Scalable, 28 cores | 10 cores (20 threads), 2.2GHz | Intel Xeon Silver 4114 |
 | GPU              | 4 PCIe 3.0 x16 + 2 PCIe 3.0 x8 | nenhum | - |
-| RAM              | 16 x 64 GiB (RDIMM) ou 128 GiB (LRDIMM), DDR4 2933 MHz, ECC | 1 x 16 GiB DDR4 2666 MHz | Samsung M393A2K40BB2-CTD |  
+| RAM              | 16 x 64GiB (RDIMM) ou 128GiB (LRDIMM), DDR4 2933MHz, ECC | 1 x 16GiB DDR4 2666MHz | Samsung M393A2K40BB2-CTD |  
 | NVMe             | PCI. 3.0 x4, M.2 22110/2280/2260 | nenhum | - |
 | SATA             | 14 x SATA3 | 1 x HDD 3TB | Seagate SkyHawk ST3000VX010-2E31 |
 
 ## Antp
 
+| Componente       | Interface/Capacidade | Instalado | Modelo |
+|------------------|----------------------|-----------|--------|
+| Servidor         | - | - | Dell PowerEdge R7525 ([specs/manual](https://i.dell.com/sites/csdocuments/Product_Docs/pt/br/PowerEdge-R7525-Spec-Sheet.pdf)) |
+| Placa-mãe        | - | - | Dell 0H3K7P |
+| CPU              | 2 x 2nd or 3rd Gen AMD EPYC, 128 cores | 24 cores (48 threads), 3.9 GHz | AMD EPYC 7402 |
+| GPU              | 3 x 300W (DW) ou 6 x 75W (SW) | 3 x  | NVidia |
+| RAM              | 32 x 64GiB (RDIMM) ou 128GiB (LRDIMM), DDR4 3200MHz, ECC | 16 x 8GiB DDR4 3200MHz | Samsung M393A1K43DB2-CWE |
+| NVMe (outras interfaces?) | PCIe 4.0 x?, U.2? 2.5 pol. (22110/2280/2260?), **960GB ou 1.6TB**–15.36TB | nenhum | - |
+| SATA             | 24 x SATA3, 1–10TB | 1 x SSD 480GB | Micron 5300 Pro MTFDDAK480TDS |
+| SAS? |
 
 # Sistema operacional
 Ubuntu Server 18.04 LTS (long-term support) com suporte [até abril de 2023](https://wiki.ubuntu.com/BionicBeaver/ReleaseNotes).
