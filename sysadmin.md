@@ -6,7 +6,7 @@ The computer systems administration tasks are performed by members of the [sysad
 - Plans and discussions are in:
     - **WhatsApp group:** AMPhyBio Sysadmin → general discussions (preferred)
     - [GitHub issues](https://github.com/amphybio/sysadmin/issues) → detailed discussions and task tracking
-    - [GitHub projects](https://github.com/orgs/amphybio/projects/3) → planning of pending tasks
+    - [GitHub projects](https://github.com/orgs/amphybio/projects/11) → planning of pending tasks
 
 ## Relevant wiki pages
 
