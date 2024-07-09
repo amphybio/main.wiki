@@ -28,4 +28,4 @@ The computer systems administration tasks are performed by members of the [sysad
 
 ---
 
-[[https://lumecloud.com/wp-content/uploads/2017/07/No-Praise-Meme.jpg]]
+![](https://i.imgur.com/a4Dnnpy.jpeg)
