@@ -8,18 +8,22 @@ The computer systems administration tasks are performed by members of the [sysad
     - [GitHub issues](https://github.com/amphybio/sysadmin/issues) → detailed discussions and task tracking
     - [GitHub projects](https://github.com/orgs/amphybio/projects/3) → planning of pending tasks
 
-## Sysadmin wiki pages
-- [EACH laboratory](EACH-laboratory)
+## Relevant wiki pages
+
+- [AMPhyBio Laboratory](AMPhyBio-Laboratory)
+- [Centro de Investigação Translacional em Oncologia (CTO ICESP)](CTO-Icesp)
+- System administration:
+  - [servers setup](EACH-server-setup)
+  - [available applications](EACH-server-apps)
   - [desktops setup](EACH-desktops-setup)
   - [network setup](EACH-network-setup)
-  - [server setup](EACH-server-setup)
-  - [server available applications](EACH-server-apps)
-- [CTO Icesp laboratory](CTO-Icesp)
+
 - [GitHub organization settings](GitHub-organization)
 - [Mailing list settings](Mailing-list)
 - [Google calendar settings](Google-calendar)
 
 ## Resources
+
 * [Linux Journey](https://linuxjourney.com) → great short tutorials for Linux
 * [Unix man pages](https://www.unix.com/man-page-repository.php) → online documentation for Unix commands
 * [Red Hat Enterprise Linux documentation](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux) → in depth guides for administration tasks
