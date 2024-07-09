@@ -4,9 +4,9 @@ The computer systems administration tasks are performed by members of the [sysad
     - _this_ and [linked wiki pages](#sysadmin-wiki-pages);
     - files archived in the [`sysadmin`](https://github.com/amphybio/sysadmin) repository.
 - Plans and discussions are in:
-    - [GitHub issues](https://github.com/amphybio/sysadmin/issues) → **requests** and discussions for specific tasks
-    - [GitHub team discussions](https://github.com/orgs/amphybio/teams/sysadmin) → general discussions
-    - [GitHub projects](https://github.com/orgs/amphybio/projects/3) → pending tasks kanban
+    - **WhatsApp group:** AMPhyBio Sysadmin → general discussions (preferred)
+    - [GitHub issues](https://github.com/amphybio/sysadmin/issues) → detailed discussions and task tracking
+    - [GitHub projects](https://github.com/orgs/amphybio/projects/3) → planning of pending tasks
 
 ## Sysadmin wiki pages
 - [EACH laboratory](EACH-laboratory)
