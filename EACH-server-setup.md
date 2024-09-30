@@ -15,11 +15,11 @@
 |------------------|----------------------|-----------|--------|
 | Servidor         | - | - | Customizado |
 | Placa-mãe        | - | - | Supermicro X11DPi-N(T) ([specs](https://www.supermicro.com/en/products/motherboard/x11dpi-n), [manual](https://www.supermicro.com/manuals/motherboard/C620/MNL-1773.pdf)) |
-| CPU              | 2 x 2nd Gen Intel Xeon Scalable, 28 cores | 10 cores (20 threads), 2.2GHz | Intel Xeon Silver 4114 |
+| CPU              | 2 x 2nd Gen Intel Xeon Scalable, 28 cores | 1 x 10 cores (20 threads), 2.2 GHz | Intel Xeon Silver 4114 ([specs](https://ark.intel.com/content/www/us/en/ark/products/123550/intel-xeon-silver-4114-processor-13-75m-cache-2-20-ghz.html)) |
 | GPU              | 4 PCIe 3.0 x16 + 2 PCIe 3.0 x8 | nenhum | - |
-| RAM              | 16 x 64GiB (RDIMM) ou 128GiB (LRDIMM), DDR4 2933MHz, ECC | 1 x 16GiB DDR4 2666MHz | Samsung M393A2K40BB2-CTD |  
-| NVMe             | PCI. 3.0 x4, M.2 22110/2280/2260 | nenhum | - |
-| SATA             | 14 x SATA3 | 1 x HDD 3TB | Seagate SkyHawk ST3000VX010-2E31 |
+| RAM              | 16 x 64 GiB (RDIMM) ou 128 GiB (LRDIMM), DDR4 2933 MHz, ECC | 2 x 16 GiB, RDIMM, DDR4 2666 MHz | Samsung M393A2K40BB2-CTD |  
+| NVMe             | PCI. 3.0 x4, M.2 22110/2280/2260 | M.2 2280 1 TB | Kingston SNV2S1000G |
+| SATA             | 14 x SATA3 | 1 x HDD 3 TB | Seagate SkyHawk ST3000VX010-2E31 |
 
 ## Antp
 
@@ -27,12 +27,21 @@
 |------------------|----------------------|-----------|--------|
 | Servidor         | - | - | Dell PowerEdge R7525 ([specs/manual](https://i.dell.com/sites/csdocuments/Product_Docs/pt/br/PowerEdge-R7525-Spec-Sheet.pdf)) |
 | Placa-mãe        | - | - | Dell 0H3K7P |
-| CPU              | 2 x 2nd or 3rd Gen AMD EPYC, 128 cores | 24 cores (48 threads), 3.9 GHz | AMD EPYC 7402 |
-| GPU              | 3 x 300W (DW) ou 6 x 75W (SW) | 3 x  | NVidia |
-| RAM              | 32 x 64GiB (RDIMM) ou 128GiB (LRDIMM), DDR4 3200MHz, ECC | 16 x 8GiB DDR4 3200MHz | Samsung M393A1K43DB2-CWE |
-| NVMe (outras interfaces?) | PCIe 4.0 x?, U.2? 2.5 pol. (22110/2280/2260?), **960GB ou 1.6TB**–15.36TB | nenhum | - |
-| SATA             | 24 x SATA3, 1–10TB | 1 x SSD 480GB | Micron 5300 Pro MTFDDAK480TDS |
+| CPU              | 2 x 2nd or 3rd Gen AMD EPYC, 128 cores | 1 x 24 cores (48 threads), 3.9 GHz | AMD EPYC 7402 ([specs](https://www.amd.com/en/support/downloads/drivers.html/processors/epyc/epyc-7002-series/amd-epyc-7402.html))|
+| GPU              | 3 x 300 W (DW) ou 6 x 75 W (SW) | 3 x **???** | NVidia **???** |
+| RAM              | 32 x 64 GiB (RDIMM) ou 128 GiB (LRDIMM), DDR4 3200 MHz, ECC | 16 x 8 GiB, RDIMM, DDR4 3200 MHz | Samsung M393A1K43DB2-CWE |
+| NVMe (outras interfaces?) | PCIe 4.0 x?, U.2? 2.5 pol. (22110/2280/2260?), **960 GB ou 1.6 TB**–15.36 TB | nenhum | - |
+| SATA             | 24 x SATA3, 1–10 TB | 1 x SSD 480G B + 4 x HDD 2 TB (RAID?) | Micron 5300 Pro MTFDDAK480TDS, Seagate Barracuda ST2000DM008 |
 | SAS? |
+
+## Desktops
+
+| Componente       | Interface/Capacidade | Instalado | Modelo |
+|------------------|----------------------|-----------|--------|
+| Placa-mãe        | - | - | Gigabyte GA-H81M-S2PH ([specs](https://www.gigabyte.com/br/Motherboard/GA-H81M-S2PH-rev-10/sp)) |
+| CPU              | 1 x Intel H81 Express Chipset | 1 x 4 cores (4 threads), 3.2 GHz | Intel Core i5-4460 ([specs](https://www.intel.com/content/www/us/en/products/sku/80817/intel-core-i54460-processor-6m-cache-up-to-3-40-ghz/specifications.html))|
+| RAM              | 2 x 8 GiB (UDIMM), DDR3 1600 MHz | 1 x 8 GiB DDR3 1600 MHz | **???** |
+| SATA             | 2 x SATA3 + 2 x SATA2 | 1 x HDD **??? GB** | **???** |
 
 # Sistema operacional
 Ubuntu Server 18.04 LTS (long-term support) com suporte [até abril de 2023](https://wiki.ubuntu.com/BionicBeaver/ReleaseNotes).
