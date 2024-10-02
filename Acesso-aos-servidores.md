@@ -1,6 +1,6 @@
 _Read this article in English: [[Server access]]_
 
-_Este artigo apresenta uma explicação básica sobre o acesso remoto aos recursos computacionais do grupo e um passo-a-passo de primeiro acesso para novos usuários. Para detalhes sobre instalação, configuração e formas de uso do SSH, veja o artigo [Secure Shell (SSH)](/amphybio/main/wiki/Shell-Segura-(SSH))_
+_Este artigo apresenta uma explicação básica sobre o acesso remoto aos recursos computacionais do grupo e um passo-a-passo de primeiro acesso para novos usuários. Para detalhes sobre instalação, configuração e formas de uso do SSH, veja o artigo [[Shell Segura (SSH)]]_
 
 <details>
   <summary><b>Conteúdo</b></summary>
@@ -8,7 +8,7 @@ _Este artigo apresenta uma explicação básica sobre o acesso remoto aos recurs
   - [Criação de conta](#criação-de-conta)
   - [Acesso com SSH](#acesso-com-ssh)
     - [Gerando seu par de chaves](#gerando-seu-par-de-chaves)
-    - [Registrando sua primeira chave pública nos servidores](#registrandos-sua-primeira-chave-pública-nos-servidores)
+    - [Registrando sua primeira chave pública nos servidores](#registrando-sua-primeira-chave-pública-nos-servidores)
     - [Acessando os servidores](#acessando-os-servidores)
   - [Ver também](#ver-também)
 
@@ -18,14 +18,14 @@ _Este artigo apresenta uma explicação básica sobre o acesso remoto aos recurs
 
 O Laboratório AMPhyBio possui atualmente dois servidores dedicados, chamados de _[eve](https://flybase.org/reports/FBgn0000606.html)_ e _[antp](https://flybase.org/reports/FBgn0260642.html)_, que estão localizados fisicamente na EACH-USP e são acessíveis via Internet por seu **endereço IP público** compartilhado: **`143.107.58.80`**. Eles podem ser utilizados para trabalho remoto ou para executar tarefas computacionalmente intensivas.
 
-O principal método de acesso é por uma conexão de [terminal](https://github.com/amphybio/main/wiki/Command-line-basics) com **Secure Shell (SSH)**. Aplicações gráficas podem ser executadas com o SSH usando _X forwarding_. Outras formas de acesso aos recursos dos servidores (exemplo: interface web do RStudio Server ou JupyterLab) podem ser configuradas no futuro de acordo com a necessidade.
+O principal método de acesso é por uma conexão de [terminal](/amphybio/main/wiki/Command-line-basics) com **Secure Shell (SSH)**. Aplicações gráficas podem ser executadas com o SSH usando _X forwarding_. Outras formas de acesso aos recursos dos servidores (exemplo: interface web do RStudio Server ou JupyterLab) podem ser configuradas no futuro de acordo com a necessidade.
 
 # Criação de conta
 
 1. Peça para algum membro do "time" [sysadmin](https://github.com/orgs/amphybio/teams/sysadmin/members) criar uma conta de usuário para você. Dados necessários:
     - nome de usuário desejado
     - nome e sobrenome
-    - endereço de e-mail @usp.br
+    - endereço de e-mail `@usp.br`
  1. Se sua conta for criada com uma senha aleatória, altere sua senha quando fizer login pela primeira vez (_em ambos os servidores_) usando o seguinte comando:
 ```
 $ passwd
@@ -63,7 +63,7 @@ O servidor _eve_ é acessado pelo endereço IP público `143.107.58.80` usando a
 
 ### Comandos completos
 
-**Para conectar-se ao _eve_**, abra uma janela de terminal e use o comando `ssh` com o _seu nome de usuário no servidor_ e o endereço IP conforme o exemplo:
+**Para conectar-se ao _eve_**, abra uma janela de terminal e use o comando `ssh` com o seu nome de usuário _no servidor_ e o endereço IP conforme o exemplo:
 ```
 $ ssh username@143.107.58.80
 ```
@@ -77,7 +77,7 @@ $ ssh -J username@143.107.58.80 username@172.16.10.7
 
 ### Comandos simplificados com arquivo de configuração SSH
 
-Se o SSH estiver configurado corretamente pelo arquivo `~/.ssh/config` (veja o [exemplo de configuração](/amphybio/main/example/ssh_config)), os comandos para se conectar aos servidores passam a ser simplesmente "`ssh eve`" e "`ssh antp`". 
+Se o SSH estiver corretamente [configurado pelo arquivo `~/.ssh/config`](/amphybio/main/wiki/Shell-Segura-(SSH)#configuração-permanente), os comandos para se conectar aos servidores passam a ser simplesmente "`ssh eve`" e "`ssh antp`". 
 
 # Ver também
 
