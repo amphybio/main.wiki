@@ -4,10 +4,8 @@ _Read this article in English: [[Secure Shell (SSH)]]_
   <summary><b><u>Conteúdo</u></b></summary>
 
   - [Instalação de cliente SSH](#instalação-de-cliente-SSH)
-    - [Debian ou Ubuntu Linux](#debian-ou-ubuntu-linux)
-    - [Windows](#windows)
-  - [Configuração permanente](#configuração-permanente)
   - [Autenticação com chave criptográfica (RSA)](#autenticação-com-chave-criptográfica-rsa)
+  - [Configuração permanente](#configuração-permanente)
   - [Programas com interface gráfica (_X forwarding_)](#programas-com-interface-gráfica-x-forwarding)
   - [Transferência de arquivos (SCP)](#transferência-de-arquivos-scp)
   - [Recursos](#recursos)
@@ -36,7 +34,11 @@ Há diversas opções de cliente SSH para Windows 10/11. Algumas delas são:
 - [OpenSSH](https://learn.microsoft.com/pt-br/windows-server/administration/openssh/openssh_install_firstuse) ― cliente de _linha de comando_ pré-instalado (é necessário ativá-lo)
 - [PuTTY](https://www.chiark.greenend.org.uk/~sgtatham/putty/) ― cliente de interface gráfica clássico
 - [MobaXterm](https://mobaxterm.mobatek.net/) ― cliente de interface gráfica com servidor X embutido (necessário para _X forwarding_)
- 
+
+# Autenticação com chave criptográfica (RSA)
+
+Ver: https://github.com/amphybio/main/wiki/Acesso-aos-servidores#gerando-seu-par-de-chaves
+
 # Configuração permanente
 
 Para [acessar os servidores](/amphybio/main/wiki/Acesso-aos-servidores) do Laboratório AMPhyBio, as informações requeridas para conexão podem ser inseridas manualmente a cada sessão ou armazenadas em uma configuração permanente do cliente SSH.
@@ -63,10 +65,6 @@ Com este arquivo salvo com o nome e no lugar corretos, o comando para conexão c
 Um exemplo mais completo de arquivo de configuração para acessar os servidores do Laboratório AMPhyBio pode ser obtido [aqui](https://github.com/amphybio/main/blob/master/example/ssh_config).
 
 **Nota para usuários Windows:** configurações semelhantes podem ser definidas para clientes SSH com interface gráfica do Windows como o PuTTY e o MobaXterm.
-
-# Autenticação com chave criptográfica (RSA)
-
-Ver: https://github.com/amphybio/main/wiki/Acesso-aos-servidores#gerando-seu-par-de-chaves
 
 # Programas com interface gráfica (_X forwarding_)
 
