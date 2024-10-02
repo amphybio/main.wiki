@@ -1,5 +1,7 @@
 _Read this article in English: [[Server access]]_
 
+_Este artigo apresenta uma explicação básica sobre o acesso remoto aos recursos computacionais do grupo e um passo-a-passo de primeiro acesso para novos usuários. Para detalhes sobre instalação, configuração e formas de uso do SSH, veja o artigo [Secure Shell (SSH)](/amphybio/main/wiki/Shell-Segura-(SSH))_
+
 <details>
   <summary><b>Conteúdo</b></summary>
 
@@ -14,21 +16,26 @@ _Read this article in English: [[Server access]]_
 
 ---
 
-O Laboratório AMPhyBio possui dois servidores dedicados, chamados de _[eve](https://flybase.org/reports/FBgn0000606.html)_ e _[antp](https://flybase.org/reports/FBgn0260642.html)_, que estão localizados fisicamente na EACH-USP e são acessíveis via Internet por seu **endereço IP público** compartilhado: **`143.107.58.80`**. Eles podem ser utilizados para trabalho remoto ou para executar tarefas computacionalmente intensivas.
+O Laboratório AMPhyBio possui atualmente dois servidores dedicados, chamados de _[eve](https://flybase.org/reports/FBgn0000606.html)_ e _[antp](https://flybase.org/reports/FBgn0260642.html)_, que estão localizados fisicamente na EACH-USP e são acessíveis via Internet por seu **endereço IP público** compartilhado: **`143.107.58.80`**. Eles podem ser utilizados para trabalho remoto ou para executar tarefas computacionalmente intensivas.
 
-O principal método de acesso é por uma conexão de terminal com **Secure Shell (SSH)**. Aplicações gráficas podem ser executadas com o SSH usando _X forwarding_. Outras formas de acesso aos recursos dos servidores (exemplo: interface web do RStudio Server ou JupyterLab) podem ser configuradas no futuro de acordo com a necessidade.
+O principal método de acesso é por uma conexão de [terminal](https://github.com/amphybio/main/wiki/Command-line-basics) com **Secure Shell (SSH)**. Aplicações gráficas podem ser executadas com o SSH usando _X forwarding_. Outras formas de acesso aos recursos dos servidores (exemplo: interface web do RStudio Server ou JupyterLab) podem ser configuradas no futuro de acordo com a necessidade.
 
 # Criação de conta
 
-1. Peça para algum membro do "time" [sysadmin](https://github.com/orgs/amphybio/teams/sysadmin/members) criar uma conta de usuário para você;
-1. Se sua conta for criada com uma senha aleatória, altere sua senha quando fizer login pela primeira vez (_em ambos os servidores_) usando o seguinte comando:
+1. Peça para algum membro do "time" [sysadmin](https://github.com/orgs/amphybio/teams/sysadmin/members) criar uma conta de usuário para você. Dados necessários:
+    - nome de usuário desejado
+    - nome e sobrenome
+    - endereço de e-mail @usp.br
+ 1. Se sua conta for criada com uma senha aleatória, altere sua senha quando fizer login pela primeira vez (_em ambos os servidores_) usando o seguinte comando:
 ```
 $ passwd
 ```
 
+> Observação: no momento, as senhas são usadas apenas para executar comandos com `sudo` pelos usuários com permissões especiais.
+
 # Acesso com SSH
 
-As versões mais recentes dos principais sistemas operacionais vêm com um _cliente OpenSSH_ pré-instalado por padrão —incluindo o Windows, no qual ele só precisa [ser ativado](https://winaero.com/blog/enable-openssh-client-windows-10/).
+As versões mais recentes dos principais sistemas operacionais vêm com um _cliente OpenSSH_ pré-instalado por padrão —incluindo o Windows, no qual ele só precisa [ser ativado](https://winaero.com/blog/enable-openssh-client-windows-10/). Há varias alternativas de [clientes para Windows](https://github.com/amphybio/main/wiki/Shell-Segura-(SSH)#windows), como a aplicação de desktop MobaXterm. **As instruções a seguir se referem ao uso do cliente SSH de linha de comando.**
 
 Para conectar-se a qualquer um dos dois servidores, você precisará criar e registrar **suas credenciais criptográficas**. O _servidor SSH_ do _eve_ e do _antp_ está configurado para autenticar usuários usando pares de chaves criptográficas público-privadas.
 
