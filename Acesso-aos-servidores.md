@@ -1,6 +1,6 @@
 _Read this article in English: [[Server access]]_
 
-_Este artigo apresenta uma explicação básica sobre o acesso remoto aos recursos computacionais do grupo e um passo-a-passo de primeiro acesso para novos usuários. Para detalhes sobre instalação, configuração e formas de uso do SSH, veja o artigo [[Shell Segura (SSH)]]_
+_Este artigo apresenta apenas instruções básicas para que novos usuários possam acessar os recursos computacionais do grupo pela primeira vez. Para detalhes sobre instalação, configuração e formas de uso do SSH, veja o artigo [[Shell Segura (SSH)]]_
 
 <details>
   <summary><b>Conteúdo</b></summary>
