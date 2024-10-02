@@ -31,11 +31,11 @@ O principal método de acesso é por uma conexão de [terminal](/amphybio/main/w
 $ passwd
 ```
 
-> Observação: no momento, as senhas são usadas apenas para executar comandos com `sudo` pelos usuários com permissões especiais.
+> Obs.: no momento, as senhas são usadas apenas para executar comandos com `sudo` pelos usuários com permissões especiais.
 
 # Acesso com SSH
 
-As versões mais recentes dos principais sistemas operacionais vêm com um _cliente OpenSSH_ pré-instalado por padrão —incluindo o Windows, no qual ele só precisa [ser ativado](https://winaero.com/blog/enable-openssh-client-windows-10/). Há várias alternativas de [clientes SSH para Windows](https://github.com/amphybio/main/wiki/Shell-Segura-(SSH)#windows), como a aplicação de desktop MobaXterm. **As instruções a seguir se referem ao uso do cliente SSH de linha de comando.**
+As versões mais recentes dos principais sistemas operacionais vêm com um _cliente OpenSSH_ pré-instalado por padrão —incluindo o Windows, no qual ele só precisa [ser ativado](https://winaero.com/blog/enable-openssh-client-windows-10/). Há várias alternativas de [clientes SSH para Windows](/amphybio/main/wiki/Shell-Segura-(SSH)#windows), como a aplicação de desktop MobaXterm. **As instruções a seguir se referem ao uso do cliente SSH de linha de comando.**
 
 Para conectar-se a qualquer um dos dois servidores, você precisará criar e registrar **suas credenciais criptográficas**. O _servidor SSH_ do _eve_ e do _antp_ está configurado para autenticar usuários usando pares de chaves criptográficas público-privadas.
 
