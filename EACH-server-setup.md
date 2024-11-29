@@ -48,7 +48,34 @@ Ubuntu Server 18.04 LTS (long-term support) com suporte [até abril de 2023](htt
 
 Documentação: [[https://help.ubuntu.com/18.04/serverguide]]
 
+
+# Configurações de rede
+
+## Endereços IP
+
+| Máquina | Linux Device | Endereço MAC        | Endereço IP     | Tipo    | Saída |
+|---------|--------------|---------------------|-----------------|---------|-------|
+| Hb      | `enp2s0`     | `FC:AA:14:F4:EE:8B` | `172.16.10.5`   | local   |  |
+| Hb      | `enp5s0`     | `18:D6:C7:03:52:B3` | `143.107.58.81` | público |  |
+| Eve     | `eno0`       | `0C:C4:7A:F9:93:B0` | `172.16.10.6`   | local   |  |
+| Eve     | `enp181s0f1` | `0C:C4:7A:F9:93:B1` | `143.107.58.80` | público |  |
+| Antp    | `eno1`       | `CC:48:3A:2A:C0:AA` | `172.16.10.7`   | local   |  |
+| Antp    | `eno2`       | `CC:48:3A:2A:C0:AB` | não configurado |         |  |
+
+`/etc/netplan/01-netcfg.yaml`
+
+- IP fixo cedido pela USP: 143.107.58.80 (gateway 143.107.58.1)
+- [Servidores DNS da USP](https://dnssec.usp.br/operacao/recursivos-para-comunidade-usp/): 143.107.253.3, 143.107.51.2
+
+## Acesso remoto
+
+`/etc/ssh/sshd_config`
+
+- Porta 80 como alternativa para SSH
+
+
 # Usuários
+
 **Subtópicos:**
 [Gerenciamento](#gerenciamento),
 [Permissões](#permissões),
@@ -85,11 +112,13 @@ $ sudo passwd <username>
 ```
 
 ### Referências
+
 * Ubuntu Server Guide – [User Management](https://help.ubuntu.com/18.04/serverguide/user-management.html)
 * _Debian Administrator's Handbook_ – [User and Group Databases](https://www.debian.org/doc/manuals/debian-handbook/sect.user-group-databases.en.html) ([português](https://www.debian.org/doc/manuals/debian-handbook/sect.user-group-databases.pt-br.html)) e [Creating Accounts](https://www.debian.org/doc/manuals/debian-handbook/sect.creating-accounts.en.html) ([português](https://www.debian.org/doc/manuals/debian-handbook/sect.creating-accounts.pt-br.html))
 * Debian Wiki – [UsersAndGroups](https://wiki.debian.org/UsersAndGroups)
 
 ## Permissões
+
 Os sistemas Unix controlam as permissões de acessos a arquivos, de execução de programas e de utilização de recursos do sistema (ex.: rede) por meio do identificador de usuário (UID) e o de grupo de usuários (GID). Todo processo está associado a um UID e um GID, geralmente pertencentes ao usuário que o iniciou. Além disso, todo arquivo ou diretório é de propriedade de um usuário e um grupo, além de possuir bits de permissão que habilitam seu acesso, modificação e execução por terceiros.
 
 Em distribuições derivadas do Debian (ex.: Ubuntu) por padrão, usuários são atribuídos a um grupo próprio com o mesmo nome, mas podem ser adicionados a grupos extras. No Ubuntu, especificamente, o superusuário `root` (que tem permissão para fazer qualquer coisa no sistema) está desativado, o que significa que não é possível fazer login diretamente como `root` ou usando o comando `su`. No lugar disso, para executar tarefas que necessitam de privilégios de administrador, utiliza-se o comando `sudo`.
@@ -117,38 +146,31 @@ $ sudo deluser <username> sudo
 ```
 
 ### Referências
+
 * Wikipédia – [Identificador de usuário](https://pt.wikipedia.org/wiki/Identificador_de_usu%C3%A1rio)
 * Linux Journey – [Permissions](https://linuxjourney.com/lesson/file-permissions)
 * Ubuntu Community Wiki – [RootSudo](https://help.ubuntu.com/community/RootSudo) e [Sudoers](https://help.ubuntu.com/community/Sudoers)
 
 ## Recursos de hardware
+
 `cgroups` e `quota` são ferramentas do kernel Linux que permitem controlar recursos de hardware utilizados por usuário, grupo de usuários ou "projeto". Por exemplo, `cgroups` pode limitar o uso de CPU e memória RAM; `quota`, de espaço em disco.
 
 ### Cotas de espaço em disco ([`quota`](https://manpages.ubuntu.com/manpages/bionic/en/man1/quota.1.html))
+
 A partição de disco que contém o diretório `/home/`, onde ficam os arquivos dos usuários, possui 2.6 TB de espaço. Para evitar que um usuário acidentalmente esgote todo o espaço, o que poderia provocar erros em tarefas sendo executadas por outros usuários ou até mesmo **impedir o login no sistema**, foi estabelecido uma cota de usuário (_usrquota_) de 2.0 TB. Um _soft limit_ de 1.0 TB faz com que sejamos alertados caso utilizemos espaço acima deste nível.
 
 A cota de um novo usuário é configurada de forma automática quando ele é criando pelo comando `adduser`, usando como modelo a cota do usuário `root`. Os arquivos de configuração que habilitam esses mecanismos são o `/etc/fstab` e o `/etc/adduser.conf`. [[sysadmin/commit/a2d44af](https://github.com/amphybio/sysadmin/commit/a2d44af)]
 
 ### Referências
+
 - Tutorial – [How To Set Filesystem Quotas on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-set-filesystem-quotas-on-ubuntu-18-04)
 - ArchWiki – [Disk quota](https://wiki.archlinux.org/index.php/Disk_quota)
 - _Storage Administration Guide_ (RHEL) – [Configuring Disk Quotas](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/ch-disk-quotas) e [Managing Disk Quotas](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/storage_administration_guide/s1-disk-quotas-managing)
 - Ubuntu Manpages – [`quotactl(2)`](https://manpages.ubuntu.com/manpages/bionic/en/man2/quotactl.2.html)`
 
-# Configurações de rede
-## Endereços IP
-
-`/etc/netplan/01-netcfg.yaml`
-
-- IP fixo cedido pela USP: 143.107.58.80 (gateway 143.107.58.1)
-- [Servidores DNS da USP](https://dnssec.usp.br/operacao/recursivos-para-comunidade-usp/): 143.107.253.3, 143.107.51.2
-## Acesso remoto
-
-`/etc/ssh/sshd_config`
-
-- Porta 80 como alternativa para SSH
 
 # Configurações de segurança
+
 ## Repositórios e atualizações de segurança
 
 `/etc/apt/sources.list`
@@ -166,6 +188,7 @@ A cota de um novo usuário é configurada de forma automática quando ele é cri
 `/usr/local/bin/pkg`
 
 - Pequeno programa `pkg` com comando `install` que permite a alguns usuários instalar novos pacotes (mas não permite atualizar ou remover pacotes)
+
 
 # Diversos
 
