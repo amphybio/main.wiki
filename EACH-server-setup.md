@@ -62,10 +62,10 @@ Documentação: [[https://help.ubuntu.com/18.04/serverguide]]
 | Antp    | `eno1`       | `CC:48:3A:2A:C0:AA` | `172.16.10.7`   | local   | ??? |
 | Antp    | `eno2`       | `CC:48:3A:2A:C0:AB` | não configurado |         | ??? |
 
+[Servidores DNS da USP](https://dnssec.usp.br/operacao/recursivos-para-comunidade-usp/): `143.107.253.3`, `143.107.51.2`
+
 `/etc/netplan/01-netcfg.yaml`
 
-- IP fixo cedido pela USP: 143.107.58.80 (gateway 143.107.58.1)
-- [Servidores DNS da USP](https://dnssec.usp.br/operacao/recursivos-para-comunidade-usp/): 143.107.253.3, 143.107.51.2
 
 ## Acesso remoto
 
