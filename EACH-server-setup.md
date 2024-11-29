@@ -43,11 +43,6 @@
 | RAM              | 2 x 8 GiB (UDIMM), DDR3 1600 MHz | 1 x 8 GiB DDR3 1600 MHz | **???** |
 | SATA             | 2 x SATA3 + 2 x SATA2 | 1 x HDD **??? GB** | **???** |
 
-# Sistema operacional
-Ubuntu Server 18.04 LTS (long-term support) com suporte [até abril de 2023](https://wiki.ubuntu.com/BionicBeaver/ReleaseNotes).
-
-Documentação: [[https://help.ubuntu.com/18.04/serverguide]]
-
 
 # Configurações de rede
 
@@ -72,6 +67,13 @@ Documentação: [[https://help.ubuntu.com/18.04/serverguide]]
 `/etc/ssh/sshd_config`
 
 - Porta 80 como alternativa para SSH
+
+
+# Sistema operacional
+
+Ubuntu Server 18.04 LTS (long-term support) com suporte [até abril de 2023](https://wiki.ubuntu.com/BionicBeaver/ReleaseNotes).
+
+Documentação: [[https://help.ubuntu.com/18.04/serverguide]]
 
 
 # Usuários
