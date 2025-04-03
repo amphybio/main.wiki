@@ -52,8 +52,8 @@
 |---------|--------------|---------------------|-----------------|---------|-------|
 | Hb      | `enp2s0`     | `FC:AA:14:F4:EE:8B` | `172.16.10.5`   | local   | superior (onboard)  |
 | Hb      | `enp5s0`     | `18:D6:C7:03:52:B3` | `143.107.58.81` | público | inferior (offboard) |
-| Eve     | `eno0`       | `0C:C4:7A:F9:93:B0` | `172.16.10.6`   | local   | ??? |
-| Eve     | `enp181s0f1` | `0C:C4:7A:F9:93:B1` | `143.107.58.80` | público | ??? |
+| Eve     | `eno0`       | `0C:C4:7A:F9:93:B0` | `172.16.10.6`   | local   | superior |
+| Eve     | `enp181s0f1` | `0C:C4:7A:F9:93:B1` | `143.107.58.80` | público | inferior |
 | Antp    | `eno1`       | `CC:48:3A:2A:C0:AA` | `172.16.10.7`   | local   | ??? |
 | Antp    | `eno2`       | `CC:48:3A:2A:C0:AB` | não configurado |         | ??? |
 
