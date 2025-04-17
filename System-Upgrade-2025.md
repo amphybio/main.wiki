@@ -14,6 +14,7 @@
 
 - **Remote system management:** Puppet?
 - **Network proxying:** Nginx?
+- **VPN:** WireGuard?
 - **Web serving:** ???
 
 ### Computing nodes
