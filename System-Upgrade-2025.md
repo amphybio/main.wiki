@@ -20,3 +20,13 @@
 ### Computing nodes
 
 - **GPU parallel computing:** CUDA
+
+## Upgrade tasks
+
+1. Format root file system
+1. Install Debian
+1. Set up network
+1. Set up remote access (SSH)
+1. Install essential tools
+1. Set up users
+1. Set up secondary disks
