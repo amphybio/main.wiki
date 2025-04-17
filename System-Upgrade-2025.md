@@ -38,13 +38,12 @@
 ### Computing
 - compilers, "build essentials"
 - LLM tools
-- LibreOffice Calc?
+- LibreOffice Calc
 - Maple
-- ~Microsoft Excel~
 - pip, pipx, venv, python-dev
 - PyPy, Python 2, Cython
 - R, Biobase, Rpy2, Reticulate
-
+- Sage
 
 ### Reporting
 - Gnuplot
