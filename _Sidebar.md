@@ -21,7 +21,7 @@ the-server)
 - [Shell Segura (SSH)](/amphybio/main/wiki/Shell-Segura-(SSH))
 
 
-## Conhecimento básico e referências
+## Referências básicas
 
 - [Statistical inference](/amphybio/main/wiki/Inference)
 - [Organização de projeto](/amphybio/main/wiki/Organizacao-de-Projeto)
