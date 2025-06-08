@@ -1,14 +1,11 @@
-## AMPhyBio
-
-- [AMPhyBio Laboratory](/amphybio/main/wiki/AMPhyBio-Laboratory)
-  - [Informações sobre o CTO (Icesp)](/amphybio/main/wiki/CTO-Icesp)
-  - [Primeiros passos para novos membros](/amphybio/main/wiki/First-steps)
-- [Servers' setup](/amphybio/main/wiki/)
+- [Primeiros passos](/amphybio/main/wiki/Home#Primeiros-passos-para-noves-membros-e-colaboradores)
+- [Informações sobre o CTO (Icesp)](/amphybio/main/wiki/CTO-Icesp)
+- [Servidores do laboratório](/amphybio/main/wiki/)
   - [Administração dos sistemas](/amphybio/main/wiki/sysadmin)
   - [Upgrade 2025](/amphybio/main/wiki/System-Upgrade-2025)
 
 
-## Tools
+## Ferramentas
 
 - [Command-line basics](/amphybio/main/wiki/Command-line-basics)
 - [Criptografia](/amphybio/main/wiki/Criptografia)
@@ -23,7 +20,7 @@
   - [Acesso aos servidores](/amphybio/main/wiki/Acesso-aos-servidores) ([Server access](/amphybio/main/wiki/Server-access))
 
 
-## Knowledge base
+## Conhecimento básico e referências
 
 - [Statistical inference](/amphybio/main/wiki/Inference)
 - [Organização de projeto](/amphybio/main/wiki/Organizacao-de-Projeto)
