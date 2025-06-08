@@ -1,1 +1,1 @@
-**Dica:** [como adicionar imagens às páginas da wiki](/amphybio/main/wiki/Adding-images-to-a-GitHub-wiki-page) 🖼️
+**Dica:** [como adicionar _imagens_ às páginas da wiki](/amphybio/main/wiki/Adding-images-to-a-GitHub-wiki-page)
