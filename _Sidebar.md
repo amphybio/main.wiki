@@ -1,26 +1,33 @@
 ## AMPhyBio
-[AMPhyBio Laboratory](/amphybio/main/wiki/AMPhyBio-Laboratory)
 
-[CTO Icesp](/amphybio/main/wiki/CTO-Icesp)
+- [AMPhyBio Laboratory](/amphybio/main/wiki/AMPhyBio-Laboratory)
+  - [Informações sobre o CTO (Icesp)](/amphybio/main/wiki/CTO-Icesp)
+  - [Primeiros passos para novos membros](/amphybio/main/wiki/First-steps)
+- [Servers' setup](/amphybio/main/wiki/)
+  - [Administração dos sistemas](/amphybio/main/wiki/sysadmin)
+  - [Upgrade 2025](/amphybio/main/wiki/System-Upgrade-2025)
 
-[Acesso aos servidores](/amphybio/main/wiki/Acesso-aos-servidores) ([Server access](/amphybio/main/wiki/Server-access))
-
-[Git on the server](/amphybio/main/wiki/Git-repositories-on-the-server)
 
 ## Tools
-[Command-line](/amphybio/main/wiki/Command-line-basics)
 
-[git](/amphybio/main/wiki/git)
+- [Command-line basics](/amphybio/main/wiki/Command-line-basics)
+- [Criptografia](/amphybio/main/wiki/Criptografia)
+- [Docker](/amphybio/main/wiki/Docker)
+- [Git](/amphybio/main/wiki/git)
+  - [Git repositories on the server](/amphybio/main/wiki/Git-repositories-on-the-server)
+- [gnuplot](/amphybio/main/wiki/gnuplot)
+- [LaTeX](/amphybio/main/wiki/LaTeX)
+- [Python](/amphybio/main/wiki/Python)
+- [R](/amphybio/main/wiki/R)
+- [Shell Segura (SSH)](/amphybio/main/wiki/Shell-Segura-(SSH))
+  - [Acesso aos servidores](/amphybio/main/wiki/Acesso-aos-servidores) ([Server access](/amphybio/main/wiki/Server-access))
 
-[gnuplot](/amphybio/main/wiki/gnuplot)
 
-[LaTeX](/amphybio/main/wiki/LaTeX)
+## Knowledge base
 
-[Python](/amphybio/main/wiki/Python)
+- [Statistical inference](/amphybio/main/wiki/Inference)
+- [Organização de projeto](/amphybio/main/wiki/Organizacao-de-Projeto)
 
-[R](/amphybio/main/wiki/R)
+---
 
-[Shell Segura (SSH)](/amphybio/main/wiki/Shell-Segura-(SSH))
-
-## References
-[Inference](/amphybio/main/wiki/Inference)
+[Adding images to a GitHub wiki page](/amphybio/main/wiki/Adding-images-to-a-GitHub-wiki-page)
