@@ -1,1 +1,1 @@
-**Nota:** quando for editar uma página, lembre-se de citar _fontes e referências!_
+**Dica:** [como adicionar imagens às páginas da wiki](/amphybio/main/wiki/Adding-images-to-a-GitHub-wiki-page)
