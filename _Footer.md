@@ -1,1 +1,1 @@
-**Note:** remember to cite the original sources of information, with links if possible.
+**Nota:** quando for editar uma página, lembre-se de citar _fontes e referências!_
