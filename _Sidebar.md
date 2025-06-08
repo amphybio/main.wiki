@@ -25,8 +25,9 @@
 
 ## Knowledge base
 
-- [Statistical inference](/amphybio/main/wiki/Inference)
-- [Organização de projeto](/amphybio/main/wiki/Organizacao-de-Projeto)
+[Statistical inference](/amphybio/main/wiki/Inference)
+
+[Organização de projeto](/amphybio/main/wiki/Organizacao-de-Projeto)
 
 ---
 
