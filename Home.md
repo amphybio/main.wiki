@@ -13,8 +13,8 @@ A proposta desta wiki é centralizar informações importantes e compartilhar al
 Here is the link to the [group's organization](https://github.com/amphybio). There are many there:
 
 - **Overview/Repositories**: repositórios git do grupo. Os repositórios privados só podem ser vistos se você estiver logado na sua conta. Temos dois repositórios especiais:
-  - `main` ― wiki e arquivos diversos
-  - `amphy-utils` ― biblioteca de código (Python, R, etc.)
+  - [`main`](/amphybio/main) ― wiki e arquivos diversos
+  - [`amphy-utils`](/amphybio/amphy-utils) ― biblioteca de código (Python, R, etc.)
 
 - **[Projects](/orgs/amphybio/projects?query=is%3Aopen)**: para organização de projetos e tarefas.
 
