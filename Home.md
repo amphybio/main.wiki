@@ -12,16 +12,13 @@ A proposta desta wiki é centralizar informações importantes e compartilhar al
 
 Here is the link to the [group's organization](https://github.com/amphybio). There are many there:
 
-- **Overview**: a list of all the group's repositories. There are three special ones:
-  - `main` , and there should be all the general code, scripts, templates, etc.  In main you will also find the *wiki* tab.
-  - `amphybio-utils`
-  - `sysadmin`
+- **Overview/Repositories**: repositórios git do grupo. Os repositórios privados só podem ser vistos se você estiver logado na sua conta. Temos dois repositórios especiais:
+  - `main` ― wiki e arquivos diversos
+  - `amphy-utils` ― biblioteca de código (Python, R, etc.)
 
-**[People](https://github.com/orgs/amphybio/people)**: you can see who is added to the repository and which teams they belong to.
+- **[Projects](/orgs/amphybio/projects?query=is%3Aopen)**: para organização de projetos e tarefas.
 
-**[Teams](https://github.com/orgs/amphybio/teams)**: lists all the teams available.
-
-**[Projects](https://github.com/orgs/amphybio/projects)** is the most important. There you can see a list of [Kanban boards](https://wikipedia.org/wiki/Kanban) of all the ongoing projects. You can add your own project by clicking in the green button labelled "New Project" in the right upper corner. You can find [here](https://help.github.com/en/articles/about-project-boards) all you need to know about creating a project board in GitHub.
+- **People/Teams**: membros da organização e grupos da organização, que são usados para controlar o acesso aos repositórios.
 
 
 ## Primeiros passos para novos membros e colaboradores
