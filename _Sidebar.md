@@ -1,4 +1,4 @@
-- [Primeiros passos](/amphybio/main/wiki/Home#Primeiros-passos-para-noves-membros-e-colaboradores)
+- [Primeiros passos](/amphybio/main/wiki/Home#Primeiros-passos-para-novos-membros-e-colaboradores)
 - [Informações sobre o CTO (Icesp)](/amphybio/main/wiki/CTO-Icesp)
 - [Servidores do laboratório](/amphybio/main/wiki/)
   - [Acesso aos servidores](/amphybio/main/wiki/Acesso-aos-servidores) ([Server access](/amphybio/main/wiki/Server-access))
