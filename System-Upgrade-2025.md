@@ -43,6 +43,7 @@
 - PyPy, Python 2, Cython
 - R, Biobase, Rpy2, Reticulate
 - Sage
+- JupyterLab
 
 ### Reporting
 - Gnuplot
@@ -57,4 +58,6 @@
 ### Others
 - Chromium, Firefox
 - PDF and image viewers
-
+- ImageJ/Fiji
+- KNIME (ImajeJ plugin)
+- RStudio Server
