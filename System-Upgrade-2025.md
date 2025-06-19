@@ -1,30 +1,4 @@
-# Upgrade e configuração básica dos sistemas do laboratório
-
-Objetivo: configurar todas as máquinas do laboratório (servidores e PCs) com uma mesma versão atualizada do Linux para facilitar garantir a disponibilidade dos recursos computacionais e simplificar a seu gerenciamento. A distribuição escolhida foi o Debian Linux 12 "Bookworm" (stable).
-
-## Etapas e tarefas
-
-Como os PCs do lab e o do ICESP já estão configurados, **começaremos pelo Eve** para depois reproduzir as etapas de configuração no Antp:
-
-1. Instalação do sistema (presencial)
-    - [ ] Formatar sistema de arquivos
-    - [ ] Instalar o Debian
-    - [ ] Criar usuários para setup
-    - [ ] Configurar rede
-    - [ ] Configurar acesso SSH com senha
-
-1. Configuração básica
-    - [ ] Instalar conjunto mínimo de pacotes
-    - [ ] Formatar e configurar storage
-    - [ ] Criar usuários para todos
-    - [ ] Configura acesso SSH com chave pública
-    - [ ] 
-
-1. Aplicações do sistema
-    - [ ] Firewall
-
-1. Aplicações dos usuários
-   - [ ] CUDA
+# Lista de desejos de software
 
 ## System specifications
 
