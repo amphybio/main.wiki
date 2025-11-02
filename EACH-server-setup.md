@@ -16,7 +16,7 @@
 | Servidor         | - | - | Customizado |
 | Placa-mãe        | - | - | Supermicro X11DPi-N(T) ([specs](https://www.supermicro.com/en/products/motherboard/x11dpi-n), [manual](https://www.supermicro.com/manuals/motherboard/C620/MNL-1773.pdf)) |
 | CPU              | 2 x 2nd Gen Intel Xeon Scalable, 28 cores | 1 x 10 cores (20 threads), 2.2 GHz | Intel Xeon Silver 4114 ([specs](https://ark.intel.com/content/www/us/en/ark/products/123550/intel-xeon-silver-4114-processor-13-75m-cache-2-20-ghz.html)) |
-| GPU              | 4 PCIe 3.0 x16 + 2 PCIe 3.0 x8 | nenhum | - |
+| GPU              | 4 PCIe 3.0 x16 + 2 PCIe 3.0 x8 | 1 x Nvidia | GeForce GTX 770 |
 | RAM              | 16 x 64 GiB (RDIMM) ou 128 GiB (LRDIMM), DDR4 2933 MHz, ECC | 2 x 16 GiB, RDIMM, DDR4 2666 MHz | Samsung M393A2K40BB2-CTD |  
 | NVMe             | PCI. 3.0 x4, M.2 22110/2280/2260 | M.2 2280 1 TB | Kingston SNV2S1000G |
 | SATA             | 14 x SATA3 | 1 x HDD 3 TB | Seagate SkyHawk ST3000VX010-2E31 |
