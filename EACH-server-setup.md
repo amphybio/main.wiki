@@ -28,7 +28,7 @@
 | Servidor         | - | - | Dell PowerEdge R7525 ([specs/manual](https://i.dell.com/sites/csdocuments/Product_Docs/pt/br/PowerEdge-R7525-Spec-Sheet.pdf)) |
 | Placa-mãe        | - | - | Dell 0H3K7P |
 | CPU              | 2 x 2nd or 3rd Gen AMD EPYC, 128 cores | 1 x 24 cores (48 threads), 3.9 GHz | AMD EPYC 7402 ([specs](https://www.amd.com/en/support/downloads/drivers.html/processors/epyc/epyc-7002-series/amd-epyc-7402.html))|
-| GPU              | 3 x 300 W (DW) ou 6 x 75 W (SW) | 3 x **???** | NVidia **???** |
+| GPU              | 3 x 300 W (DW) ou 6 x 75 W (SW) | 3 x Nvidia | A30 PCIe 24GB |
 | RAM              | 32 x 64 GiB (RDIMM) ou 128 GiB (LRDIMM), DDR4 3200 MHz, ECC | 16 x 8 GiB, RDIMM, DDR4 3200 MHz | Samsung M393A1K43DB2-CWE |
 | NVMe (outras interfaces?) | PCIe 4.0 x?, U.2? 2.5 pol. (22110/2280/2260?), **960 GB ou 1.6 TB**–15.36 TB | nenhum | - |
 | SATA             | 24 x SATA3, 1–10 TB | 1 x SSD 480G B + 4 x HDD 2 TB (RAID?) | Micron 5300 Pro MTFDDAK480TDS, Seagate Barracuda ST2000DM008 |
