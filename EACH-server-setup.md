@@ -43,6 +43,19 @@
 | RAM              | 2 x 8 GiB (UDIMM), DDR3 1600 MHz | 1 x 8 GiB DDR3 1600 MHz | **???** |
 | SATA             | 2 x SATA3 + 2 x SATA2 | 1 x HDD **??? GB** | **???** |
 
+## Armazenamento
+
+HOST|NAME|TYPE|TRAN|SIZE|MODEL|STATE|MOUNTPOINTS|PARTTYPENAME|FSTYPE|LABEL|UUID|PARTUUID
+-|-|-|-|-|-|-|-|-|-|-|-|-
+hb|sda|disk|sata|111,8G|ADATA SU650|running||||||
+hb|sdb|disk|sata|931,5G|ST1000DM003-1ER162|running||||||
+eve|sda|disk|sata|2,7T|ST3000VX010-2E3166|running|/mnt/backup||ext4||13e4ca53-2628-49a4-b587-21c2b41c7c8b|
+eve|nvme0n1|disk|nvme|931,5G|KINGSTON SNV2S1000G|live||||||
+antp|sda|disk|sata|447,1G|MTFDDAK480TDS|running||||||
+antp|sdb|disk|sata|1,8T|ST2000DM008-2UB102|running|/mnt/disk2||ext4||ca814f06-ebc6-4f60-af84-d37f7d7d0e3d|
+antp|sdc|disk|sata|1,8T|ST2000DM008-2UB102|running||||||
+antp|sdd|disk|sata|1,8T|ST2000DM008-2UB102|running|/mnt/disk1||ext4||0f4246f4-7aec-4dbf-bf52-87e613a7cdcf|
+antp|sde|disk|sata|1,8T|ST2000DM008-2UB102|running|/mnt/disk3||ext4||d792c27b-d71e-42b6-97e3-1b734823137c|
 
 # Configurações de rede
 
