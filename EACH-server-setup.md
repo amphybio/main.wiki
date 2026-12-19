@@ -74,21 +74,6 @@ antp|sde|disk|sata|1,8T|ST2000DM008-2UB102|running|/mnt/disk3||ext4||d792c27b-d7
 
 `/etc/netplan/01-netcfg.yaml`
 
-
-## Acesso remoto
-
-`/etc/ssh/sshd_config`
-
-- Porta 80 como alternativa para SSH
-
-
-# Sistema operacional
-
-Ubuntu Server 18.04 LTS (long-term support) com suporte [até abril de 2023](https://wiki.ubuntu.com/BionicBeaver/ReleaseNotes).
-
-Documentação: [[https://help.ubuntu.com/18.04/serverguide]]
-
-
 # Usuários
 
 **Subtópicos:**
