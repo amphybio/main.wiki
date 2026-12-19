@@ -4,8 +4,6 @@
   - [Acesso aos servidores](/amphybio/main/wiki/Acesso-aos-servidores) ([Server access](/amphybio/main/wiki/Server-access))
   - [Git repositories on the server](/amphybio/main/wiki/Git-repositories-on-the-server)
   - [Administração dos sistemas](/amphybio/main/wiki/sysadmin)
-  - [Upgrade 2025](/amphybio/main/wiki/System-Upgrade-2025)
-
 
 ## Ferramentas
 
